@@ -23,7 +23,7 @@
 - **한반도 변동기록 통합 설정집 v1.2** 핵심 요약: [`docs/worldbuilding.md`](docs/worldbuilding.md), [`data/worldlines.json`](data/worldlines.json)
 - 기타 확인된 기획·비문학 초안(카탈로그 수록): `전문직의 신 (작품 기획서)`, `신이 되는 법 (비문학 에세이, 106쪽)`
 - **저작권·프라이버시 제외 항목**:
-  - `Yosef Okada Journal entry` (Google Drive 공유 시트): 제3자(`winter376901@gmail.com`) 소유의 EVE Online(CCP Games) 공식 로어 번역 자료이므로 저작권 보호를 위해 공개 저장소에서 제외했습니다.
+  - `Yosef Okada Journal entry` (Google Drive 공유 시트): 제3자(외부 Google 계정, 개인정보 보호를 위해 비식별 처리) 소유의 EVE Online(CCP Games) 공식 로어 번역 자료이므로 저작권 보호를 위해 공개 저장소에서 제외했습니다.
   - 개인 메모, 자격증명, 스크린샷, 수업 자료 등 비공개 파일은 모두 제외했습니다.
 
 ## GitHub Pages 활성화 방법 (1단계)

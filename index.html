@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data:; connect-src 'self'; font-src 'self' https://fonts.gstatic.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';" />
+  <meta name="referrer" content="no-referrer" />
   <title>오현근 오픈소스 웹소설 서재 · Open Novel Archive</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -116,6 +118,15 @@
   <footer><div class="container">© 2026 오현근 (@ohhyeongeun) · CC-BY-4.0 (Content) / MIT (Code)</div></footer>
 
   <script>
+    function esc(v) {
+      return String(v ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#39;");
+    }
+    const SAFE_SLUG = /^[a-zA-Z0-9_-]+$/;
     const epCache = {};
     let catalog = { series: [] };
     let worldlines = [];
@@ -142,10 +153,10 @@
       const g = document.getElementById('series-grid');
       g.innerHTML = catalog.series.map(s => `
         <div class="card">
-          <span class="badge">${s.status || ''}</span>
-          <h3 style="font-family:var(--font-serif);margin:10px 0 6px;">${s.title}</h3>
-          <p style="color:var(--muted);font-size:13.5px;">${s.note || ''} · 수록 회차 ${s.episodes.length}편</p>
-          <button class="btn primary" onclick="openSeries('${s.id}')">목차 보기</button>
+          <span class="badge">${esc(s.status || '')}</span>
+          <h3 style="font-family:var(--font-serif);margin:10px 0 6px;">${esc(s.title)}</h3>
+          <p style="color:var(--muted);font-size:13.5px;">${esc(s.note || '')} · 수록 회차 ${s.episodes.length}편</p>
+          <button class="btn primary" type="button" data-open-series="${esc(s.id)}">목차 보기</button>
         </div>
       `).join('');
     }
@@ -155,14 +166,14 @@
       if (!s) return;
       curSeries = s;
       document.getElementById('series-detail').innerHTML = `
-        <button class="btn" onclick="showTab('library')">← 서재</button>
-        <h2 style="font-family:var(--font-serif);margin:12px 0 6px;">${s.title}</h2>
-        <div style="color:var(--muted);font-size:13px;">${s.status} · ${s.note}</div>
+        <button class="btn" type="button" data-go-library="1">← 서재</button>
+        <h2 style="font-family:var(--font-serif);margin:12px 0 6px;">${esc(s.title)}</h2>
+        <div style="color:var(--muted);font-size:13px;">${esc(s.status)} · ${esc(s.note)}</div>
       `;
       document.getElementById('chapter-list').innerHTML = s.episodes.map(e => `
-        <div class="ch-row" onclick="openEp('${s.id}','${e.slug}')">
-          <span><strong>${e.num}</strong> &nbsp; ${e.title}</span>
-          <span style="color:var(--muted);font-size:12px;">${e.chars ? e.chars.toLocaleString()+'자' : ''}</span>
+        <div class="ch-row" role="button" tabindex="0" data-open-series="${esc(s.id)}" data-open-ep="${esc(e.slug)}">
+          <span><strong>${esc(e.num)}</strong> &nbsp; ${esc(e.title)}</span>
+          <span style="color:var(--muted);font-size:12px;">${e.chars ? Number(e.chars).toLocaleString()+'자' : ''}</span>
         </div>
       `).join('');
       showTab('series');
@@ -181,13 +192,16 @@
       showTab('reader');
       const key = sid + '/' + slug;
       try {
+        if (!SAFE_SLUG.test(String(sid)) || !SAFE_SLUG.test(String(slug))) {
+          throw new Error('Invalid episode identifier');
+        }
         if (!epCache[key]) {
-          const res = await fetch(`./data/episodes/${sid}/${slug}.json`);
+          const res = await fetch(`./data/episodes/${encodeURIComponent(sid)}/${encodeURIComponent(slug)}.json`);
           if (!res.ok) throw new Error('Episode not yet uploaded');
           epCache[key] = await res.json();
         }
         const ep = epCache[key];
-        bodyEl.innerHTML = ep.body.split(/\r?\n/).filter(l => l.trim()).map(l => '<p>' + l.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;') + '</p>').join('');
+        bodyEl.innerHTML = String(ep.body ?? '').split(/\r?\n/).filter(l => l.trim()).map(l => '<p>' + esc(l) + '</p>').join('');
       } catch (err) {
         bodyEl.innerHTML = '<p style="color:var(--muted);text-align:center;">이 회차의 JSON 파일이 아직 저장소에 업로드되지 않았습니다. <code>open-novel-archive-full.zip</code> 또는 <code>scripts/build_catalog.py</code>로 업로드해 주세요.</p>';
       }
@@ -239,8 +253,17 @@
       try { const r = await fetch('./data/catalog.json'); catalog = await r.json(); } catch (e) {}
       try { const r = await fetch('./data/worldlines.json'); worldlines = await r.json(); } catch (e) {}
       renderGrid();
-      document.getElementById('world-tbody').innerHTML = worldlines.map(w => `<tr><td><strong>${w.code}</strong></td><td>${w.name}</td><td>${w.vol}</td><td>${w.desc}</td></tr>`).join('');
+      document.getElementById('world-tbody').innerHTML = worldlines.map(w => `<tr><td><strong>${esc(w.code)}</strong></td><td>${esc(w.name)}</td><td>${esc(w.vol)}</td><td>${esc(w.desc)}</td></tr>`).join('');
     })();
+
+    document.addEventListener('click', (ev) => {
+      const libBtn = ev.target.closest('[data-go-library]');
+      if (libBtn) { showTab('library'); return; }
+      const epBtn = ev.target.closest('[data-open-ep]');
+      if (epBtn) { openEp(epBtn.dataset.openSeries, epBtn.dataset.openEp); return; }
+      const sBtn = ev.target.closest('[data-open-series]');
+      if (sBtn) { openSeries(sBtn.dataset.openSeries); }
+    });
   </script>
 </body>
 </html>
