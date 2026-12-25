@@ -67,6 +67,15 @@
       ]
     },
     {
+      "id": "orions-arm-shorts",
+      "title": "오리온 팔 단편 컬렉션",
+      "status": "1편 완결 (하드 SF·크리스마스 단편)",
+      "note": "실버벨, 별의 직조자, 다이슨 트리(에테르의 숲), 녹색의 침묵",
+      "episodes": [
+        { "id": "oa-1", "slug": "001", "num": "단편 1", "title": "실버벨의 크리스마스 — 오리온 팔 단편", "chars": 10170, "embedded": true }
+      ]
+    },
+    {
       "id": "early-drafts",
       "title": "초기 습작 노트",
       "status": "1편 수록 (2022 Drive 초안)",
