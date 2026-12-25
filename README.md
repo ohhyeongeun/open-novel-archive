@@ -1,2 +1,42 @@
-# open-novel-archive
-오현근 오픈소스 웹소설 서재 (Open Novel Archive) — CC-BY-4.0 소설 본문 · MIT 정적 웹소설 리더 &amp; GitHub Pages 아카이브
+# 오현근 오픈소스 웹소설 서재 (Open Novel Archive)
+
+문피아 등 폐쇄형 플랫폼 대신, **누구나 로그인·결제 없이 자유롭게 읽고 공유할 수 있는 오픈소스 웹소설 아카이브 및 정적 리더**입니다.
+
+- **작가**: 오현근 (Hyeon-Geun Oh · [@ohhyeongeun](https://github.com/ohhyeongeun))
+- **웹 리더 코드 라이선스**: **MIT License** (`LICENSE`)
+- **소설 본문·설정집 라이선스**: **CC-BY-4.0** (`LICENSE-CONTENT`)
+- **AI 협업 집필 고지**: [`AI-DISCLOSURE.md`](AI-DISCLOSURE.md)
+
+## 수록 작품 (현재 선공개 16편 · 총 73,892자)
+
+| 작품명 | 상태 / 범위 | 현재 저장소 수록 회차 |
+| :--- | :--- | :--- |
+| **한반도 변동기록** | 연재중 (통합·리부트) | 프롤로그 + 1화 ~ 7화 **전편** (`data/episodes/hanbando/`) |
+| **좌천된 국정원 분석관이 대체역사로 출근함** | 본편 250화 완결 / 외전 280화 확인 | 226화, 240화, 250화(본편 완결), 279화, 280화 (`data/episodes/jwachon/`) |
+| **이토의 아들 - 제국의 장부** | 200화 완결 (Drive에서 102~200화 확인) | 104화, 199화, 200화(완결) (`data/episodes/ito/`) |
+
+### 설정집·기획서·기타 아카이브
+- **한반도 변동기록 통합 설정집 v1.2** 핵심 요약: [`docs/worldbuilding.md`](docs/worldbuilding.md), [`data/worldlines.json`](data/worldlines.json)
+- 기타 확인된 기획·비문학 초안(카탈로그 수록): `전문직의 신 (작품 기획서)`, `신이 되는 법 (비문학 에세이, 106쪽)`, `Maji ul' & Orions_Arm` 세계관 자료, 과거 습작 모음
+
+## GitHub Pages 활성화 방법 (1단계)
+
+이 저장소는 별도의 GitHub Actions 워크플로우 없이 **`main` 브랜치 루트(`/`)**에서 바로 GitHub Pages로 배포되도록 구성되어 있습니다.
+
+1. 저장소 **Settings → Pages** 이동
+2. **Build and deployment → Source**를 `Deploy from a branch`로 선택
+3. **Branch**를 `main` / `/ (root)`로 지정하고 **Save** 클릭
+4. 배포 완료 주소: `https://ohhyeongeun.github.io/open-novel-archive/`
+
+## 내 컴퓨터(로컬 PC)에 있는 나머지 원고 추가하기
+
+Google Drive에 미동기화된 로컬 원고(예: **`이토의 아들 - 제국의 장부` 1~101화**, **`좌천된 국정원 분석관이 대체역사로 출근함` 나머지 회차**, 기타 공개 희망 단편 등)는 아래 스크립트로 손쉽게 JSON 인덱스로 변환해 추가할 수 있습니다.
+
+```bash
+python3 scripts/build_catalog.py \
+  --series ito \
+  --input "/내_PC의_원고_폴더/이토의_아들" \
+  --out data
+```
+
+> **주의**: 개인정보, 자격증명, 사적 메모, 스크린샷, 수업 자료 등 공개에 적합하지 않은 파일은 업로드 전에 제외해 주세요.
