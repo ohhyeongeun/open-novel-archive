@@ -45,6 +45,35 @@
         { "id": "ito-199", "slug": "199", "num": "199화", "title": "199화 - 이름 칸 옆을 비워 둔 사람", "chars": 5942, "embedded": true },
         { "id": "ito-200", "slug": "200", "num": "200화", "title": "200화 - 빈칸은 다음 사람의 자리다 [완결]", "chars": 6552, "embedded": true }
       ]
+    },
+    {
+      "id": "magic-physics",
+      "title": "마법에는 이유가 있어야 한다",
+      "status": "1화 파일럿 수록 (하드판타지·과학 마법)",
+      "note": "계정 대화 아카이브 복원 · 물리학도 주인공의 마도 산업혁명기",
+      "episodes": [
+        { "id": "mp-1", "slug": "001", "num": "1화", "title": "제1화. 마법에는 이유가 있어야 한다", "chars": 5484, "embedded": true }
+      ]
+    },
+    {
+      "id": "munpia-shorts",
+      "title": "단편·파일럿 컬렉션 (문피아 기획작)",
+      "status": "3편 수록 (헌터·힐링·아포칼립스)",
+      "note": "계정 대화 아카이브에서 추출한 별도 단편·1화 기획 모음",
+      "episodes": [
+        { "id": "ms-1", "slug": "001", "num": "단편 1", "title": "SSS급 헌터들의 고장 난 무기를 고쳐줍니다 — 1화", "chars": 3146, "embedded": true },
+        { "id": "ms-2", "slug": "002", "num": "단편 2", "title": "퇴사하고 시골에 목욕탕을 열었더니 거물들이 줄을 섬 — 1화", "chars": 2969, "embedded": true },
+        { "id": "ms-3", "slug": "003", "num": "단편 3", "title": "지구 멸망 D-180, 해고당해서 나만 살 벙커를 짓습니다 — 1화", "chars": 2990, "embedded": true }
+      ]
+    },
+    {
+      "id": "early-drafts",
+      "title": "초기 습작 노트",
+      "status": "1편 수록 (2022 Drive 초안)",
+      "note": "Google Drive에 보관된 초기 단문 습작",
+      "episodes": [
+        { "id": "ed-1", "slug": "001", "num": "습작", "title": "글로벌 엘리트가 되었다 (2022 초안)", "chars": 406, "embedded": true }
+      ]
     }
   ]
 }
