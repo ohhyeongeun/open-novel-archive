@@ -1,0 +1,50 @@
+{
+  "author": "오현근 (Hyeon-Geun Oh)",
+  "github": "ohhyeongeun",
+  "licenses": {
+    "content": "CC-BY-4.0",
+    "code": "MIT"
+  },
+  "series": [
+    {
+      "id": "hanbando",
+      "title": "한반도 변동기록",
+      "status": "연재중 · 프롤로그~7화 전편 수록",
+      "note": "통합·리부트 에디션",
+      "episodes": [
+        { "id": "hb-p", "slug": "p", "num": "P", "title": "프롤로그. 열람 등급: 대중 오락", "chars": 665, "embedded": true },
+        { "id": "hb-1", "slug": "001", "num": "1화", "title": "1화. 결재 대기", "chars": 7274, "embedded": true },
+        { "id": "hb-2", "slug": "002", "num": "2화", "title": "2화. 주사 강해율", "chars": 5588, "embedded": true },
+        { "id": "hb-3", "slug": "003", "num": "3화", "title": "3화. 사개치부", "chars": 4632, "embedded": true },
+        { "id": "hb-4", "slug": "004", "num": "4화", "title": "4화. 결재", "chars": 3647, "embedded": true },
+        { "id": "hb-5", "slug": "005", "num": "5화", "title": "5화. 환국면", "chars": 5757, "embedded": true },
+        { "id": "hb-6", "slug": "006", "num": "6화", "title": "6화. 1997년을 아는 남자", "chars": 5488, "embedded": true },
+        { "id": "hb-7", "slug": "007", "num": "7화", "title": "7화. 원(圓) 방어", "chars": 5153, "embedded": true }
+      ]
+    },
+    {
+      "id": "jwachon",
+      "title": "좌천된 국정원 분석관이 대체역사로 출근함",
+      "status": "본편 250화 완결 / 외전 280화 확인",
+      "note": "대표·완결 5편 선공개 (나머지 회차 scripts/build_catalog.py로 추가)",
+      "episodes": [
+        { "id": "jw-226", "slug": "226", "num": "226화", "title": "제226화. 별점 4.8점의 잔상", "chars": 3574, "embedded": true },
+        { "id": "jw-240", "slug": "240", "num": "240화", "title": "제240화. 제412호 기안 용지", "chars": 3670, "embedded": true },
+        { "id": "jw-250", "slug": "250", "num": "250화", "title": "제250화. 열람 권한 없음 (본편 완결)", "chars": 3672, "embedded": true },
+        { "id": "jw-279", "slug": "279", "num": "279화", "title": "제279화. 외전 2부 · 심계원 제2법정", "chars": 2877, "embedded": true },
+        { "id": "jw-280", "slug": "280", "num": "280화", "title": "제280화. 외전 2부 · 차비 계정", "chars": 3175, "embedded": true }
+      ]
+    },
+    {
+      "id": "ito",
+      "title": "이토의 아들 - 제국의 장부",
+      "status": "200화 완결",
+      "note": "대표·완결 3편 선공개 (1~101화 로컬 원고 및 나머지 회차 추가 가능)",
+      "episodes": [
+        { "id": "ito-104", "slug": "104", "num": "104화", "title": "104화 - 오지 않은 허가증", "chars": 6226, "embedded": true },
+        { "id": "ito-199", "slug": "199", "num": "199화", "title": "199화 - 이름 칸 옆을 비워 둔 사람", "chars": 5942, "embedded": true },
+        { "id": "ito-200", "slug": "200", "num": "200화", "title": "200화 - 빈칸은 다음 사람의 자리다 [완결]", "chars": 6552, "embedded": true }
+      ]
+    }
+  ]
+}

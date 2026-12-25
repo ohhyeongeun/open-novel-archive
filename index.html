@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>오현근 오픈소스 웹소설 서재 · Open Novel Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#FBF9F5; --surface:#FFFFFF; --soft:#F3EFE7; --border:#E5DED2; --text:#1F1D1A; --muted:#5F5A52; --accent:#8B3A2F; --accent-soft:#F6ECEA; --ok-bg:#E8F2EC; --ok-text:#1E5A38; --font-ui:'Inter','Noto Sans KR',sans-serif; --font-serif:'Noto Serif KR',Georgia,serif; --font-sans:'Noto Sans KR','Inter',sans-serif; }
+    body[data-theme="sepia"] { --bg:#F2E9D8; --surface:#F8F1E3; --soft:#EAE0CC; --border:#D9CCB3; --text:#3B3123; --muted:#6B5D49; --accent:#8C3B2B; --accent-soft:#E9D9D0; }
+    body[data-theme="dark"] { --bg:#131417; --surface:#1B1D22; --soft:#23262D; --border:#2F333C; --text:#ECEAE4; --muted:#9FA0A8; --accent:#D47A6A; --accent-soft:#2E2120; --ok-bg:#1C2E24; --ok-text:#7BC99C; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:var(--font-ui); line-height:1.6; }
+    .container { max-width:1080px; margin:0 auto; padding:0 20px; }
+    #progress { position:fixed; top:0; left:0; height:3px; width:0; background:var(--accent); z-index:99; }
+    header { position:sticky; top:0; background:var(--bg); border-bottom:1px solid var(--border); z-index:80; }
+    .h-in { display:flex; align-items:center; justify-content:space-between; min-height:60px; gap:10px; }
+    .brand { display:flex; align-items:center; gap:9px; border:none; background:none; cursor:pointer; font-family:var(--font-serif); font-weight:700; font-size:16px; color:var(--text); }
+    .seal { width:28px; height:28px; border-radius:6px; border:1.5px solid var(--accent); color:var(--accent); background:var(--accent-soft); display:inline-flex; align-items:center; justify-content:center; font-size:13px; }
+    nav { display:flex; gap:4px; }
+    .btn { border:1px solid var(--border); background:var(--surface); color:var(--text); padding:7px 12px; border-radius:8px; cursor:pointer; font-size:13px; }
+    .btn.primary { background:var(--accent); color:#fff; border-color:var(--accent); font-weight:600; }
+    .btn.active { background:var(--accent-soft); color:var(--accent); border-color:transparent; font-weight:600; }
+    main { padding:28px 0 60px; }
+    .hero, .card, .paper { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:24px; margin-bottom:18px; }
+    .grid { display:grid; grid-template-columns:1fr; gap:16px; }
+    @media (min-width:720px) { .grid { grid-template-columns:repeat(2,1fr); } }
+    .badge { display:inline-block; font-size:11px; font-weight:600; padding:3px 8px; border-radius:6px; background:var(--ok-bg); color:var(--ok-text); }
+    .ch-row { display:flex; justify-content:space-between; align-items:center; padding:12px 16px; border-bottom:1px solid var(--border); cursor:pointer; }
+    .ch-row:hover { background:var(--soft); }
+    .reader-bar { display:flex; flex-wrap:wrap; gap:6px; justify-content:space-between; align-items:center; margin-bottom:16px; background:var(--surface); border:1px solid var(--border); padding:10px 14px; border-radius:10px; }
+    .reader-body { font-family:var(--font-serif); font-size:17px; line-height:1.85; word-break:keep-all; }
+    .reader-body.sans { font-family:var(--font-sans); }
+    .reader-body p { margin:0 0 1.2em; }
+    .hidden { display:none; }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th, td { padding:9px 10px; border-bottom:1px solid var(--border); text-align:left; }
+    th { background:var(--soft); color:var(--muted); }
+    footer { border-top:1px solid var(--border); padding:20px 0 36px; text-align:center; font-size:12px; color:var(--muted); }
+  </style>
+</head>
+<body data-theme="light">
+  <div id="progress"></div>
+  <header>
+    <div class="container h-in">
+      <button class="brand" id="go-home"><span class="seal">錄</span><span>오현근 서재</span></button>
+      <nav>
+        <button class="btn active" data-tab="library">서재</button>
+        <button class="btn" data-tab="world">변동백과</button>
+        <button class="btn" data-tab="about">작가·라이선스</button>
+      </nav>
+      <button class="btn" id="theme-btn">테마: 라이트</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="tab-library">
+      <div class="hero">
+        <span class="badge">CC-BY-4.0 소설 · MIT 코드 · 오픈소스 아카이브</span>
+        <h1 style="font-family:var(--font-serif);margin:12px 0 8px;">문피아 담장을 넘어, 기록된 모든 세계를 오픈소스로.</h1>
+        <p style="color:var(--muted);margin:0 0 16px;">오현근(@ohhyeongeun)의 대체역사·SF·역사경제 웹소설을 GitHub Pages 정적 리더로 자유롭게 열람합니다.</p>
+        <button class="btn primary" id="quick-prologue">한반도 변동기록 프롤로그 읽기</button>
+      </div>
+      <div id="series-grid" class="grid"></div>
+    </section>
+
+    <section id="tab-series" class="hidden">
+      <div class="card" id="series-detail"></div>
+      <div class="card" style="padding:0;overflow:hidden;" id="chapter-list"></div>
+    </section>
+
+    <section id="tab-reader" class="hidden" style="max-width:780px;margin:0 auto;">
+      <div class="reader-bar">
+        <button class="btn" id="reader-back">← 목차</button>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          <button class="btn" id="font-toggle">명조</button>
+          <button class="btn" id="size-dec">A-</button>
+          <button class="btn" id="size-inc">A+</button>
+          <button class="btn" id="bm-toggle">☆ 책갈피</button>
+        </div>
+      </div>
+      <article class="paper">
+        <div style="text-align:center;border-bottom:1px solid var(--border);padding-bottom:18px;margin-bottom:24px;">
+          <div id="r-series" style="color:var(--accent);font-size:12.5px;font-weight:600;"></div>
+          <h2 id="r-title" style="font-family:var(--font-serif);margin:6px 0;"></h2>
+          <div id="r-meta" style="color:var(--muted);font-size:12px;"></div>
+        </div>
+        <div id="r-body" class="reader-body"></div>
+      </article>
+      <div style="display:flex;gap:10px;justify-content:space-between;">
+        <button class="btn" id="prev-ep" style="flex:1;">← 이전 화</button>
+        <button class="btn" id="next-ep" style="flex:1;">다음 화 →</button>
+      </div>
+    </section>
+
+    <section id="tab-world" class="hidden">
+      <div class="card">
+        <h2 style="font-family:var(--font-serif);margin-top:0;">변동백과 · 통합 설정집 v1.2</h2>
+        <p style="color:var(--muted);">“주인공은 세계를 구하는 사람이 아니라, 세계를 ‘기록하는 직장인’이다.”</p>
+        <table><thead><tr><th>코드</th><th>세계선</th><th>등장</th><th>특징</th></tr></thead><tbody id="world-tbody"></tbody></table>
+      </div>
+    </section>
+
+    <section id="tab-about" class="hidden">
+      <div class="card">
+        <h2 style="font-family:var(--font-serif);margin-top:0;">작가 · 라이선스 · AI 협업 집필 고지</h2>
+        <p><strong>오현근 (Hyeon-Geun Oh · @ohhyeongeun)</strong> — 소설 본문·설정 텍스트 <strong>CC-BY-4.0</strong> / 웹 리더 코드 <strong>MIT License</strong>.</p>
+        <p><strong>AI 협업 워크플로우 (통합설정집 v1.2 기준)</strong>: ① 작가가 화별 비트를 직접 작성 → ② AI 초안 → ③ 작가가 소리 내어 읽으며 재집필 → ④ AI 설정 충돌·말투 검수.</p>
+        <p>전체 원고는 <code>scripts/build_catalog.py</code>로 <code>data/episodes/&lt;series&gt;/&lt;slug&gt;.json</code>을 생성해 추가할 수 있습니다.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© 2026 오현근 (@ohhyeongeun) · CC-BY-4.0 (Content) / MIT (Code)</div></footer>
+
+  <script>
+    const epCache = {};
+    let catalog = { series: [] };
+    let worldlines = [];
+    let state = { theme:'light', font:'serif', size:17, bookmarks:[] };
+    let curSeries = null, curEpSlug = null;
+
+    try { const s = JSON.parse(localStorage.getItem('ona_state') || 'null'); if (s) state = { ...state, ...s }; } catch (e) {}
+    function save() { try { localStorage.setItem('ona_state', JSON.stringify(state)); } catch (e) {} }
+
+    function showTab(id) {
+      document.querySelectorAll('main > section').forEach(s => s.classList.add('hidden'));
+      document.getElementById('tab-' + id).classList.remove('hidden');
+      document.querySelectorAll('nav .btn').forEach(b => b.classList.toggle('active', b.dataset.tab === id));
+      window.scrollTo({ top:0, behavior:'instant' });
+    }
+
+    function applyTheme() {
+      document.body.setAttribute('data-theme', state.theme);
+      const map = { light:'라이트', sepia:'세피아', dark:'다크' };
+      document.getElementById('theme-btn').textContent = '테마: ' + (map[state.theme] || '라이트');
+    }
+
+    function renderGrid() {
+      const g = document.getElementById('series-grid');
+      g.innerHTML = catalog.series.map(s => `
+        <div class="card">
+          <span class="badge">${s.status || ''}</span>
+          <h3 style="font-family:var(--font-serif);margin:10px 0 6px;">${s.title}</h3>
+          <p style="color:var(--muted);font-size:13.5px;">${s.note || ''} · 수록 회차 ${s.episodes.length}편</p>
+          <button class="btn primary" onclick="openSeries('${s.id}')">목차 보기</button>
+        </div>
+      `).join('');
+    }
+
+    function openSeries(sid) {
+      const s = catalog.series.find(x => x.id === sid);
+      if (!s) return;
+      curSeries = s;
+      document.getElementById('series-detail').innerHTML = `
+        <button class="btn" onclick="showTab('library')">← 서재</button>
+        <h2 style="font-family:var(--font-serif);margin:12px 0 6px;">${s.title}</h2>
+        <div style="color:var(--muted);font-size:13px;">${s.status} · ${s.note}</div>
+      `;
+      document.getElementById('chapter-list').innerHTML = s.episodes.map(e => `
+        <div class="ch-row" onclick="openEp('${s.id}','${e.slug}')">
+          <span><strong>${e.num}</strong> &nbsp; ${e.title}</span>
+          <span style="color:var(--muted);font-size:12px;">${e.chars ? e.chars.toLocaleString()+'자' : ''}</span>
+        </div>
+      `).join('');
+      showTab('series');
+    }
+
+    async function openEp(sid, slug) {
+      const s = catalog.series.find(x => x.id === sid);
+      if (!s) return;
+      curSeries = s; curEpSlug = slug;
+      const meta = s.episodes.find(x => x.slug === slug);
+      document.getElementById('r-series').textContent = s.title;
+      document.getElementById('r-title').textContent = meta ? meta.title : slug;
+      document.getElementById('r-meta').textContent = meta ? `${meta.num} · ${meta.chars.toLocaleString()}자` : '';
+      const bodyEl = document.getElementById('r-body');
+      bodyEl.innerHTML = '<p style="color:var(--muted);text-align:center;">원고를 불러오는 중...</p>';
+      showTab('reader');
+      const key = sid + '/' + slug;
+      try {
+        if (!epCache[key]) {
+          const res = await fetch(`./data/episodes/${sid}/${slug}.json`);
+          if (!res.ok) throw new Error('Episode not yet uploaded');
+          epCache[key] = await res.json();
+        }
+        const ep = epCache[key];
+        bodyEl.innerHTML = ep.body.split(/\r?\n/).filter(l => l.trim()).map(l => '<p>' + l.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;') + '</p>').join('');
+      } catch (err) {
+        bodyEl.innerHTML = '<p style="color:var(--muted);text-align:center;">이 회차의 JSON 파일이 아직 저장소에 업로드되지 않았습니다. <code>open-novel-archive-full.zip</code> 또는 <code>scripts/build_catalog.py</code>로 업로드해 주세요.</p>';
+      }
+      const idx = s.episodes.findIndex(x => x.slug === slug);
+      const prev = document.getElementById('prev-ep'), next = document.getElementById('next-ep');
+      prev.disabled = idx <= 0; prev.onclick = idx > 0 ? () => openEp(sid, s.episodes[idx-1].slug) : null;
+      next.disabled = idx >= s.episodes.length - 1; next.onclick = idx < s.episodes.length - 1 ? () => openEp(sid, s.episodes[idx+1].slug) : null;
+      syncBm();
+    }
+
+    function syncBm() {
+      const k = curSeries ? `${curSeries.id}-${curEpSlug}` : '';
+      document.getElementById('bm-toggle').textContent = state.bookmarks.includes(k) ? '★ 책갈피됨' : '☆ 책갈피';
+    }
+
+    document.getElementById('go-home').onclick = () => showTab('library');
+    document.querySelectorAll('nav .btn').forEach(b => b.onclick = () => showTab(b.dataset.tab));
+    document.getElementById('theme-btn').onclick = () => {
+      const o = ['light','sepia','dark']; state.theme = o[(o.indexOf(state.theme)+1)%3]; applyTheme(); save();
+    };
+    document.getElementById('reader-back').onclick = () => curSeries ? openSeries(curSeries.id) : showTab('library');
+    document.getElementById('font-toggle').onclick = () => {
+      state.font = state.font === 'serif' ? 'sans' : 'serif';
+      document.getElementById('r-body').classList.toggle('sans', state.font === 'sans');
+      document.getElementById('font-toggle').textContent = state.font === 'serif' ? '명조' : '고딕'; save();
+    };
+    document.getElementById('size-dec').onclick = () => { state.size = Math.max(14, state.size-1); document.getElementById('r-body').style.fontSize = state.size+'px'; save(); };
+    document.getElementById('size-inc').onclick = () => { state.size = Math.min(24, state.size+1); document.getElementById('r-body').style.fontSize = state.size+'px'; save(); };
+    document.getElementById('bm-toggle').onclick = () => {
+      if (!curSeries) return;
+      const k = `${curSeries.id}-${curEpSlug}`;
+      const i = state.bookmarks.indexOf(k);
+      if (i >= 0) state.bookmarks.splice(i,1); else state.bookmarks.push(k);
+      syncBm(); save();
+    };
+    document.getElementById('quick-prologue').onclick = () => openEp('hanbando', 'p');
+    window.addEventListener('scroll', () => {
+      const h = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      document.getElementById('progress').style.width = Math.min(100, Math.round((window.scrollY/h)*100)) + '%';
+    }, { passive:true });
+    window.addEventListener('keydown', e => {
+      if (document.getElementById('tab-reader').classList.contains('hidden')) return;
+      if (e.key === 'ArrowLeft' && !document.getElementById('prev-ep').disabled) document.getElementById('prev-ep').click();
+      if (e.key === 'ArrowRight' && !document.getElementById('next-ep').disabled) document.getElementById('next-ep').click();
+    });
+
+    (async function init() {
+      applyTheme();
+      try { const r = await fetch('./data/catalog.json'); catalog = await r.json(); } catch (e) {}
+      try { const r = await fetch('./data/worldlines.json'); worldlines = await r.json(); } catch (e) {}
+      renderGrid();
+      document.getElementById('world-tbody').innerHTML = worldlines.map(w => `<tr><td><strong>${w.code}</strong></td><td>${w.name}</td><td>${w.vol}</td><td>${w.desc}</td></tr>`).join('');
+    })();
+  </script>
+</body>
+</html>
