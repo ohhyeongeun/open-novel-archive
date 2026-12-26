@@ -7,19 +7,20 @@
 - **소설 본문·설정집 라이선스**: **CC-BY-4.0** (`LICENSE-CONTENT`)
 - **AI 협업 집필 고지**: [`AI-DISCLOSURE.md`](AI-DISCLOSURE.md)
 
-## 수록 작품 (7개 시리즈/컬렉션 · 총 26편 · 112,428자)
+## 수록 작품 (8개 시리즈/컬렉션 · 총 515편 · 약 279만 자)
 
-> **현재 JSON 업로드 현황**: 카탈로그의 26편 중 본문 JSON이 저장소(`data/episodes/`)에 업로드된 회차는 **7편**(`embedded: true`: `hanbando/p`, `jwachon/135·265·294·296`, `orions-arm-shorts/001`, `early-drafts/001`)이며, 나머지 **19편**은 메타데이터만 선등록된 상태(`embedded: false`)입니다.
+> **현재 JSON 업로드 현황**: 카탈로그의 515편 중 본문 JSON이 저장소(`data/episodes/`)에 업로드된 회차는 **511편**(`embedded: true`, 약 277.1만 자)이며, 나머지 **4편**(`magic-physics/001`, `munpia-shorts/001~003`)은 메타데이터만 선등록된 상태(`embedded: false`)입니다.
 
 | 시리즈 / 컬렉션 | 상태 / 범위 | 수록 회차 |
 | :--- | :--- | :--- |
-| **한반도 변동기록** | 연재중 (통합·리부트) | 프롤로그 + 1화 ~ 7화 **전편** (`data/episodes/hanbando/`) |
-| **좌천된 국정원 분석관이 대체역사로 출근함** | 본편 250화 완결 / 외전 280화·300화 구성 확인 | 135화, 226화, 240화, 250화(본편 완결), 265화, 279화, 280화, 294화, 296화 (`data/episodes/jwachon/`) |
-| **이토의 아들 - 제국의 장부** | 200화 완결 (Drive에서 102~200화 확인) | 104화, 199화, 200화(완결) (`data/episodes/ito/`) |
-| **마법에는 이유가 있어야 한다** | 1화 파일럿 (하드판타지·과학 마법) | 1화 (`data/episodes/magic-physics/`) |
-| **단편·파일럿 컬렉션 (문피아 기획작)** | 3편 수록 (헌터·힐링·아포칼립스) | 단편 1~3화 (`data/episodes/munpia-shorts/`) |
+| **한반도 변동기록** | 연재중 (통합·리부트) | 프롤로그 + 1화 ~ 7화 **전편 (8편)** (`data/episodes/hanbando/`) |
+| **좌천된 국정원 분석관이 대체역사로 출근함** | 완결 (본편 250화 + 외전 50화) | 1화 ~ 300화 **전편 (300편)** (`data/episodes/jwachon/`) |
+| **이토의 아들 - 제국의 장부** | 완결 (200화) | 1화 ~ 200화 **전편 (200편)** (`data/episodes/ito/`) |
+| **마법에는 이유가 있어야 한다** | 1화 파일럿 (하드판타지·과학 마법) | 1화 메타데이터 (`data/episodes/magic-physics/`) |
+| **단편·파일럿 컬렉션 (문피아 기획작)** | 3편 수록 (헌터·힐링·아포칼립스) | 단편 1~3화 메타데이터 (`data/episodes/munpia-shorts/`) |
 | **오리온 팔 단편 컬렉션** | 1편 완결 (하드 SF·크리스마스) | `실버벨의 크리스마스` (`data/episodes/orions-arm-shorts/001.json`) |
-| **초기 습작 노트** | 2022 Drive 초안 | `글로벌 엘리트가 되었다` (`data/episodes/early-drafts/`) |
+| **단편 문학선** | 1편 완결 (현대 단편소설) | `소금꽃 피는 쇠` (`data/episodes/literary-shorts/001.json`) |
+| **초기 습작 노트** | 2022 Drive 초안 | `글로벌 엘리트가 되었다` (`data/episodes/early-drafts/001.json`) |
 
 ### 설정집·기획서·제외 항목 안내
 - **한반도 변동기록 통합 설정집 v1.2** 핵심 요약: [`docs/worldbuilding.md`](docs/worldbuilding.md), [`data/worldlines.json`](data/worldlines.json)

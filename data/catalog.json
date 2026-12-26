@@ -10,14 +10,14 @@
       "id": "hanbando",
       "title": "한반도 변동기록",
       "status": "연재중 · 프롤로그~7화 전편 수록",
-      "note": "통합·리부트 에디션",
+      "note": "통합·리부트 에디션 · 전편 본문 수록",
       "episodes": [
         {
           "id": "hb-p",
           "slug": "p",
           "num": "P",
           "title": "프롤로그. 열람 등급: 대중 오락",
-          "chars": 665,
+          "chars": 646,
           "embedded": true
         },
         {
@@ -25,48 +25,48 @@
           "slug": "001",
           "num": "1화",
           "title": "1화. 결재 대기",
-          "chars": 7274,
-          "embedded": false
+          "chars": 7255,
+          "embedded": true
         },
         {
           "id": "hb-2",
           "slug": "002",
           "num": "2화",
           "title": "2화. 주사 강해율",
-          "chars": 5588,
-          "embedded": false
+          "chars": 5569,
+          "embedded": true
         },
         {
           "id": "hb-3",
           "slug": "003",
           "num": "3화",
           "title": "3화. 사개치부",
-          "chars": 4632,
-          "embedded": false
+          "chars": 4613,
+          "embedded": true
         },
         {
           "id": "hb-4",
           "slug": "004",
           "num": "4화",
           "title": "4화. 결재",
-          "chars": 3647,
-          "embedded": false
+          "chars": 3628,
+          "embedded": true
         },
         {
           "id": "hb-5",
           "slug": "005",
           "num": "5화",
           "title": "5화. 환국면",
-          "chars": 5757,
-          "embedded": false
+          "chars": 5738,
+          "embedded": true
         },
         {
           "id": "hb-6",
           "slug": "006",
           "num": "6화",
           "title": "6화. 1997년을 아는 남자",
-          "chars": 5488,
-          "embedded": false
+          "chars": 5469,
+          "embedded": true
         },
         {
           "id": "hb-7",
@@ -74,22 +74,1814 @@
           "num": "7화",
           "title": "7화. 원(圓) 방어",
           "chars": 5153,
-          "embedded": false
+          "embedded": true
         }
       ]
     },
     {
       "id": "jwachon",
       "title": "좌천된 국정원 분석관이 대체역사로 출근함",
-      "status": "본편 250화 완결 / 외전 280화·300화 구성 확인",
-      "note": "대표·완결 5편 + 신규 4편(135·265·294·296화) 수록 (나머지 회차 scripts/build_catalog.py로 추가)",
+      "status": "완결 · 본편 250화 + 외전 50화 (총 300화 전편 수록)",
+      "note": "1화~300화 전편 본문 수록",
       "episodes": [
+        {
+          "id": "jw-001",
+          "slug": "001",
+          "num": "1화",
+          "title": "제1화",
+          "chars": 14576,
+          "embedded": true
+        },
+        {
+          "id": "jw-002",
+          "slug": "002",
+          "num": "2화",
+          "title": "제2화",
+          "chars": 12970,
+          "embedded": true
+        },
+        {
+          "id": "jw-003",
+          "slug": "003",
+          "num": "3화",
+          "title": "제3화",
+          "chars": 14048,
+          "embedded": true
+        },
+        {
+          "id": "jw-004",
+          "slug": "004",
+          "num": "4화",
+          "title": "제4화",
+          "chars": 12988,
+          "embedded": true
+        },
+        {
+          "id": "jw-005",
+          "slug": "005",
+          "num": "5화",
+          "title": "제5화",
+          "chars": 12792,
+          "embedded": true
+        },
+        {
+          "id": "jw-006",
+          "slug": "006",
+          "num": "6화",
+          "title": "제6화",
+          "chars": 14018,
+          "embedded": true
+        },
+        {
+          "id": "jw-007",
+          "slug": "007",
+          "num": "7화",
+          "title": "제7화",
+          "chars": 9613,
+          "embedded": true
+        },
+        {
+          "id": "jw-008",
+          "slug": "008",
+          "num": "8화",
+          "title": "제8화",
+          "chars": 12687,
+          "embedded": true
+        },
+        {
+          "id": "jw-009",
+          "slug": "009",
+          "num": "9화",
+          "title": "제9화",
+          "chars": 12462,
+          "embedded": true
+        },
+        {
+          "id": "jw-010",
+          "slug": "010",
+          "num": "10화",
+          "title": "제10화",
+          "chars": 14176,
+          "embedded": true
+        },
+        {
+          "id": "jw-011",
+          "slug": "011",
+          "num": "11화",
+          "title": "제11화",
+          "chars": 12421,
+          "embedded": true
+        },
+        {
+          "id": "jw-012",
+          "slug": "012",
+          "num": "12화",
+          "title": "제12화",
+          "chars": 9984,
+          "embedded": true
+        },
+        {
+          "id": "jw-013",
+          "slug": "013",
+          "num": "13화",
+          "title": "제13화",
+          "chars": 11132,
+          "embedded": true
+        },
+        {
+          "id": "jw-014",
+          "slug": "014",
+          "num": "14화",
+          "title": "제14화",
+          "chars": 11986,
+          "embedded": true
+        },
+        {
+          "id": "jw-015",
+          "slug": "015",
+          "num": "15화",
+          "title": "제15화",
+          "chars": 10149,
+          "embedded": true
+        },
+        {
+          "id": "jw-016",
+          "slug": "016",
+          "num": "16화",
+          "title": "제16화. 늙은 호랑이의 저택",
+          "chars": 12842,
+          "embedded": true
+        },
+        {
+          "id": "jw-017",
+          "slug": "017",
+          "num": "17화",
+          "title": "제17화. 자정의 카운트다운",
+          "chars": 10040,
+          "embedded": true
+        },
+        {
+          "id": "jw-018",
+          "slug": "018",
+          "num": "18화",
+          "title": "제18화. 15분의 도박",
+          "chars": 9599,
+          "embedded": true
+        },
+        {
+          "id": "jw-019",
+          "slug": "019",
+          "num": "19화",
+          "title": "제19화. 안방의 주인",
+          "chars": 11090,
+          "embedded": true
+        },
+        {
+          "id": "jw-020",
+          "slug": "020",
+          "num": "20화",
+          "title": "제20화. 이토의 양자",
+          "chars": 11702,
+          "embedded": true
+        },
+        {
+          "id": "jw-021",
+          "slug": "021",
+          "num": "21화",
+          "title": "제21화. 두 개의 이름을 가진 괴물",
+          "chars": 4420,
+          "embedded": true
+        },
+        {
+          "id": "jw-022",
+          "slug": "022",
+          "num": "22화",
+          "title": "제22화. 내선일체의 이중장부",
+          "chars": 3798,
+          "embedded": true
+        },
+        {
+          "id": "jw-023",
+          "slug": "023",
+          "num": "23화",
+          "title": "제23화. 사상 검증과 경성의 밀사",
+          "chars": 3882,
+          "embedded": true
+        },
+        {
+          "id": "jw-024",
+          "slug": "024",
+          "num": "24화",
+          "title": "제24화. 남산의 추격과 조계지의 전파",
+          "chars": 13265,
+          "embedded": true
+        },
+        {
+          "id": "jw-025",
+          "slug": "025",
+          "num": "25화",
+          "title": "제25화. 제국 엔화의 장례식",
+          "chars": 9011,
+          "embedded": true
+        },
+        {
+          "id": "jw-026",
+          "slug": "026",
+          "num": "26화",
+          "title": "제26화. 양자의 결재",
+          "chars": 6913,
+          "embedded": true
+        },
+        {
+          "id": "jw-027",
+          "slug": "027",
+          "num": "27화",
+          "title": "제27화. 서랍 속의 시계와 오타 한 줄",
+          "chars": 8256,
+          "embedded": true
+        },
+        {
+          "id": "jw-028",
+          "slug": "028",
+          "num": "28화",
+          "title": "제28화. 본장과 부본, 그리고 신입들",
+          "chars": 8022,
+          "embedded": true
+        },
+        {
+          "id": "jw-029",
+          "slug": "029",
+          "num": "29화",
+          "title": "제29화. 내곡동이 분원이라고?",
+          "chars": 7101,
+          "embedded": true
+        },
+        {
+          "id": "jw-030",
+          "slug": "030",
+          "num": "30화",
+          "title": "제30화. 내려가는 출근길과 남의 평판",
+          "chars": 6268,
+          "embedded": true
+        },
+        {
+          "id": "jw-031",
+          "slug": "031",
+          "num": "31화",
+          "title": "제31화. 닻(Anchor)",
+          "chars": 4672,
+          "embedded": true
+        },
+        {
+          "id": "jw-032",
+          "slug": "032",
+          "num": "32화",
+          "title": "제32화. 과제에 없던 남자",
+          "chars": 5593,
+          "embedded": true
+        },
+        {
+          "id": "jw-033",
+          "slug": "033",
+          "num": "33화",
+          "title": "제33화. 검열관 강 주사",
+          "chars": 8547,
+          "embedded": true
+        },
+        {
+          "id": "jw-034",
+          "slug": "034",
+          "num": "34화",
+          "title": "제34화. 삭제된 기사 원고",
+          "chars": 5958,
+          "embedded": true
+        },
+        {
+          "id": "jw-035",
+          "slug": "035",
+          "num": "35화",
+          "title": "제35화. 맑은 날의 취조",
+          "chars": 7851,
+          "embedded": true
+        },
+        {
+          "id": "jw-036",
+          "slug": "036",
+          "num": "36화",
+          "title": "제36화. 평범한 공무원의 서랍",
+          "chars": 6782,
+          "embedded": true
+        },
+        {
+          "id": "jw-037",
+          "slug": "037",
+          "num": "37화",
+          "title": "제37화. 은유의 전파",
+          "chars": 6579,
+          "embedded": true
+        },
+        {
+          "id": "jw-038",
+          "slug": "038",
+          "num": "38화",
+          "title": "제38화. 통제의 비용과 잠결의 속삭임",
+          "chars": 7561,
+          "embedded": true
+        },
+        {
+          "id": "jw-039",
+          "slug": "039",
+          "num": "39화",
+          "title": "제39화. 동기화 후유증과 현실의 닻",
+          "chars": 6765,
+          "embedded": true
+        },
+        {
+          "id": "jw-040",
+          "slug": "040",
+          "num": "40화",
+          "title": "제40화. 서른 번째 기록자",
+          "chars": 5743,
+          "embedded": true
+        },
+        {
+          "id": "jw-041",
+          "slug": "041",
+          "num": "41화",
+          "title": "제41화. 1645의 메모",
+          "chars": 5072,
+          "embedded": true
+        },
+        {
+          "id": "jw-042",
+          "slug": "042",
+          "num": "42화",
+          "title": "제42화. 보이지 않는 경쟁자들",
+          "chars": 5752,
+          "embedded": true
+        },
+        {
+          "id": "jw-043",
+          "slug": "043",
+          "num": "43화",
+          "title": "제43화. 헌인릉의 산책과 회색 점퍼",
+          "chars": 5225,
+          "embedded": true
+        },
+        {
+          "id": "jw-044",
+          "slug": "044",
+          "num": "44화",
+          "title": "제44화. 현장 배정 완료",
+          "chars": 4444,
+          "embedded": true
+        },
+        {
+          "id": "jw-045",
+          "slug": "045",
+          "num": "45화",
+          "title": "제45화. 도쿄 내각의 아침",
+          "chars": 6843,
+          "embedded": true
+        },
+        {
+          "id": "jw-046",
+          "slug": "046",
+          "num": "46화",
+          "title": "제46화. 번국(藩國)의 장부",
+          "chars": 7155,
+          "embedded": true
+        },
+        {
+          "id": "jw-047",
+          "slug": "047",
+          "num": "47화",
+          "title": "제47화. 두 개의 이름과 원로회의",
+          "chars": 6545,
+          "embedded": true
+        },
+        {
+          "id": "jw-048",
+          "slug": "048",
+          "num": "48화",
+          "title": "제48화. 사상 검증과 경성에서 온 밀사",
+          "chars": 7434,
+          "embedded": true
+        },
+        {
+          "id": "jw-049",
+          "slug": "049",
+          "num": "49화",
+          "title": "제49화. 제국의 균열과 암전(Blackout)",
+          "chars": 5929,
+          "embedded": true
+        },
+        {
+          "id": "jw-050",
+          "slug": "050",
+          "num": "50화",
+          "title": "제50화. 서른한 번째 기록자의 보고서",
+          "chars": 7173,
+          "embedded": true
+        },
+        {
+          "id": "jw-051",
+          "slug": "051",
+          "num": "51화",
+          "title": "제51화. 법적 효력 없음",
+          "chars": 5237,
+          "embedded": true
+        },
+        {
+          "id": "jw-052",
+          "slug": "052",
+          "num": "52화",
+          "title": "제52화. 자율 예산서의 부칙 제14조",
+          "chars": 4005,
+          "embedded": true
+        },
+        {
+          "id": "jw-053",
+          "slug": "053",
+          "num": "53화",
+          "title": "제53화. 매국 관료의 결재 도장",
+          "chars": 4063,
+          "embedded": true
+        },
+        {
+          "id": "jw-054",
+          "slug": "054",
+          "num": "54화",
+          "title": "제54화. 복식부기의 그림자 장부",
+          "chars": 4266,
+          "embedded": true
+        },
+        {
+          "id": "jw-055",
+          "slug": "055",
+          "num": "55화",
+          "title": "제55화. 괄호 안의 예외 조항",
+          "chars": 4281,
+          "embedded": true
+        },
+        {
+          "id": "jw-056",
+          "slug": "056",
+          "num": "56화",
+          "title": "제56화. 정본과 부본의 역습",
+          "chars": 4586,
+          "embedded": true
+        },
+        {
+          "id": "jw-057",
+          "slug": "057",
+          "num": "57화",
+          "title": "제57화. 행정의 비용, 제도의 무게",
+          "chars": 4036,
+          "embedded": true
+        },
+        {
+          "id": "jw-058",
+          "slug": "058",
+          "num": "58화",
+          "title": "제58화. 두 언어 사이의 영수증",
+          "chars": 4105,
+          "embedded": true
+        },
+        {
+          "id": "jw-059",
+          "slug": "059",
+          "num": "59화",
+          "title": "제59화. 만기 1년 전의 강화도",
+          "chars": 3859,
+          "embedded": true
+        },
+        {
+          "id": "jw-060",
+          "slug": "060",
+          "num": "60화",
+          "title": "제60화. 두 개의 계약서",
+          "chars": 3915,
+          "embedded": true
+        },
+        {
+          "id": "jw-061",
+          "slug": "061",
+          "num": "61화",
+          "title": "제61화. 보이지 않는 썰물",
+          "chars": 3811,
+          "embedded": true
+        },
+        {
+          "id": "jw-062",
+          "slug": "062",
+          "num": "62화",
+          "title": "제62화. 공증인의 셈법",
+          "chars": 3807,
+          "embedded": true
+        },
+        {
+          "id": "jw-063",
+          "slug": "063",
+          "num": "63화",
+          "title": "제63화. 주권과 전세금 사이",
+          "chars": 3859,
+          "embedded": true
+        },
+        {
+          "id": "jw-064",
+          "slug": "064",
+          "num": "64화",
+          "title": "제64화. 동결의 명분",
+          "chars": 3811,
+          "embedded": true
+        },
+        {
+          "id": "jw-065",
+          "slug": "065",
+          "num": "65화",
+          "title": "제65화. 영흥-파리 은행의 새벽",
+          "chars": 4278,
+          "embedded": true
+        },
+        {
+          "id": "jw-066",
+          "slug": "066",
+          "num": "66화",
+          "title": "제66화. 생활인의 부본",
+          "chars": 3802,
+          "embedded": true
+        },
+        {
+          "id": "jw-067",
+          "slug": "067",
+          "num": "67화",
+          "title": "제67화. 세 개의 혀",
+          "chars": 3906,
+          "embedded": true
+        },
+        {
+          "id": "jw-068",
+          "slug": "068",
+          "num": "68화",
+          "title": "제68화. 키보드 위의 세 나라",
+          "chars": 4053,
+          "embedded": true
+        },
+        {
+          "id": "jw-069",
+          "slug": "069",
+          "num": "69화",
+          "title": "제69화. 도영수의 빨간 잉크",
+          "chars": 5207,
+          "embedded": true
+        },
+        {
+          "id": "jw-070",
+          "slug": "070",
+          "num": "70화",
+          "title": "제70화. 세 가지 젓가락질의 오후",
+          "chars": 3869,
+          "embedded": true
+        },
+        {
+          "id": "jw-071",
+          "slug": "071",
+          "num": "71화",
+          "title": "제71화. 합평회와 윤가람의 단어장",
+          "chars": 6110,
+          "embedded": true
+        },
+        {
+          "id": "jw-072",
+          "slug": "072",
+          "num": "72화",
+          "title": "제72화. 본가의 목소리",
+          "chars": 4009,
+          "embedded": true
+        },
+        {
+          "id": "jw-073",
+          "slug": "073",
+          "num": "73화",
+          "title": "제73화. 야근실의 라면과 돌아온 문법",
+          "chars": 4186,
+          "embedded": true
+        },
+        {
+          "id": "jw-074",
+          "slug": "074",
+          "num": "74화",
+          "title": "제74화. 회색 점퍼의 그림자와 출격 전야",
+          "chars": 3823,
+          "embedded": true
+        },
+        {
+          "id": "jw-075",
+          "slug": "075",
+          "num": "75화",
+          "title": "제75화. 북쪽의 다른 결말들",
+          "chars": 3936,
+          "embedded": true
+        },
+        {
+          "id": "jw-076",
+          "slug": "076",
+          "num": "76화",
+          "title": "제76화. 30분 느린 서울",
+          "chars": 5161,
+          "embedded": true
+        },
+        {
+          "id": "jw-077",
+          "slug": "077",
+          "num": "77화",
+          "title": "제77화. 국정가격 48전과 남대문 종합시장",
+          "chars": 4337,
+          "embedded": true
+        },
+        {
+          "id": "jw-078",
+          "slug": "078",
+          "num": "78화",
+          "title": "제78화. 비어 있는 14량과 두 권의 원장",
+          "chars": 4642,
+          "embedded": true
+        },
+        {
+          "id": "jw-079",
+          "slug": "079",
+          "num": "79화",
+          "title": "제79화. 공생의 복식부기",
+          "chars": 4013,
+          "embedded": true
+        },
+        {
+          "id": "jw-080",
+          "slug": "080",
+          "num": "80화",
+          "title": "제80화. 검열열차와 회색 외투의 그림자",
+          "chars": 3805,
+          "embedded": true
+        },
+        {
+          "id": "jw-081",
+          "slug": "081",
+          "num": "81화",
+          "title": "제81화. 평양 표준시의 결산서",
+          "chars": 4991,
+          "embedded": true
+        },
+        {
+          "id": "jw-082",
+          "slug": "082",
+          "num": "82화",
+          "title": "제82화. 하카타만의 대한민국",
+          "chars": 4026,
+          "embedded": true
+        },
+        {
+          "id": "jw-083",
+          "slug": "083",
+          "num": "83화",
+          "title": "제83화. 밟아 본 적 없는 땅의 가격",
+          "chars": 3868,
+          "embedded": true
+        },
+        {
+          "id": "jw-084",
+          "slug": "084",
+          "num": "84화",
+          "title": "제84화. 1950년 제7호 철제 캐비닛",
+          "chars": 4003,
+          "embedded": true
+        },
+        {
+          "id": "jw-085",
+          "slug": "085",
+          "num": "85화",
+          "title": "제85화. 삼 세대의 셈법과 흐려지는 목소리",
+          "chars": 3866,
+          "embedded": true
+        },
+        {
+          "id": "jw-086",
+          "slug": "086",
+          "num": "86화",
+          "title": "제86화. 죽은 땅문서를 담보로 세우는 법",
+          "chars": 3780,
+          "embedded": true
+        },
+        {
+          "id": "jw-087",
+          "slug": "087",
+          "num": "87화",
+          "title": "제87화. 돌아가지 못한 사람들의 부본",
+          "chars": 4244,
+          "embedded": true
+        },
+        {
+          "id": "jw-088",
+          "slug": "088",
+          "num": "88화",
+          "title": "제88화. 한강의 배급표와 개성의 야경",
+          "chars": 4581,
+          "embedded": true
+        },
+        {
+          "id": "jw-089",
+          "slug": "089",
+          "num": "89화",
+          "title": "제89화. 백팔 퍼센트의 유령 공작소",
+          "chars": 4353,
+          "embedded": true
+        },
+        {
+          "id": "jw-090",
+          "slug": "090",
+          "num": "90화",
+          "title": "제90화. 문산 세관의 환전상들",
+          "chars": 4226,
+          "embedded": true
+        },
+        {
+          "id": "jw-091",
+          "slug": "091",
+          "num": "91화",
+          "title": "제91화. 개성 특구에서 내려온 회계사",
+          "chars": 4050,
+          "embedded": true
+        },
+        {
+          "id": "jw-092",
+          "slug": "092",
+          "num": "92화",
+          "title": "제92화. 계획경제의 복식부기",
+          "chars": 3871,
+          "embedded": true
+        },
+        {
+          "id": "jw-093",
+          "slug": "093",
+          "num": "93화",
+          "title": "제93화. 닫힌 문과 열린 창문",
+          "chars": 3957,
+          "embedded": true
+        },
+        {
+          "id": "jw-094",
+          "slug": "094",
+          "num": "94화",
+          "title": "제94화. 한성부의 두 줄짜리 간판",
+          "chars": 3990,
+          "embedded": true
+        },
+        {
+          "id": "jw-095",
+          "slug": "095",
+          "num": "95화",
+          "title": "제95화. 북경으로 흘러가는 세금",
+          "chars": 3895,
+          "embedded": true
+        },
+        {
+          "id": "jw-096",
+          "slug": "096",
+          "num": "96화",
+          "title": "제96화. 방언 보조금이라는 항목",
+          "chars": 3860,
+          "embedded": true
+        },
+        {
+          "id": "jw-097",
+          "slug": "097",
+          "num": "97화",
+          "title": "제97화. 세목 제9호의 역산",
+          "chars": 4363,
+          "embedded": true
+        },
+        {
+          "id": "jw-098",
+          "slug": "098",
+          "num": "98화",
+          "title": "제98화. 예산안 각주 한 줄의 무게",
+          "chars": 4236,
+          "embedded": true
+        },
+        {
+          "id": "jw-099",
+          "slug": "099",
+          "num": "99화",
+          "title": "제99화. 네 개의 거울과 심야의 합평",
+          "chars": 3893,
+          "embedded": true
+        },
+        {
+          "id": "jw-100",
+          "slug": "100",
+          "num": "100화",
+          "title": "제100화. 경계선의 지도와 차비",
+          "chars": 4117,
+          "embedded": true
+        },
+        {
+          "id": "jw-101",
+          "slug": "101",
+          "num": "101화",
+          "title": "제101화. 글자 없는 나라",
+          "chars": 3748,
+          "embedded": true
+        },
+        {
+          "id": "jw-102",
+          "slug": "102",
+          "num": "102화",
+          "title": "제102화. 이두 약자와 한자 정본",
+          "chars": 3736,
+          "embedded": true
+        },
+        {
+          "id": "jw-103",
+          "slug": "103",
+          "num": "103화",
+          "title": "제103화. 대서소의 복식부기",
+          "chars": 3930,
+          "embedded": true
+        },
+        {
+          "id": "jw-104",
+          "slug": "104",
+          "num": "104화",
+          "title": "제104화. 문맹의 시세",
+          "chars": 3771,
+          "embedded": true
+        },
+        {
+          "id": "jw-105",
+          "slug": "105",
+          "num": "105화",
+          "title": "제105화. 벽자(僻字)의 역공",
+          "chars": 3848,
+          "embedded": true
+        },
+        {
+          "id": "jw-106",
+          "slug": "106",
+          "num": "106화",
+          "title": "제106화. 문자의 문턱",
+          "chars": 3750,
+          "embedded": true
+        },
+        {
+          "id": "jw-107",
+          "slug": "107",
+          "num": "107화",
+          "title": "제107화. Компьютер로 文書를 作成했다",
+          "chars": 3689,
+          "embedded": true
+        },
+        {
+          "id": "jw-108",
+          "slug": "108",
+          "num": "108화",
+          "title": "제108화. 3중 암호의 회계 장부",
+          "chars": 3684,
+          "embedded": true
+        },
+        {
+          "id": "jw-109",
+          "slug": "109",
+          "num": "109화",
+          "title": "제109화. 윤가람의 해독과 유령 펀드",
+          "chars": 3796,
+          "embedded": true
+        },
+        {
+          "id": "jw-110",
+          "slug": "110",
+          "num": "110화",
+          "title": "제110화. 눈썹 위의 점과 체제 전환의 브로커",
+          "chars": 3759,
+          "embedded": true
+        },
+        {
+          "id": "jw-111",
+          "slug": "111",
+          "num": "111화",
+          "title": "제111화. 체제 전환의 영수증",
+          "chars": 3725,
+          "embedded": true
+        },
+        {
+          "id": "jw-112",
+          "slug": "112",
+          "num": "112화",
+          "title": "제112화. 글자가 갈라놓은 세계",
+          "chars": 3717,
+          "embedded": true
+        },
+        {
+          "id": "jw-113",
+          "slug": "113",
+          "num": "113화",
+          "title": "제113화. 동양평화회의의 후예",
+          "chars": 3664,
+          "embedded": true
+        },
+        {
+          "id": "jw-114",
+          "slug": "114",
+          "num": "114화",
+          "title": "제114화. 평가절하 없는 나라",
+          "chars": 3628,
+          "embedded": true
+        },
+        {
+          "id": "jw-115",
+          "slug": "115",
+          "num": "115화",
+          "title": "제115화. 청산 잔액의 덫",
+          "chars": 3635,
+          "embedded": true
+        },
+        {
+          "id": "jw-116",
+          "slug": "116",
+          "num": "116화",
+          "title": "제116화. 뤼순의 비밀 부속서",
+          "chars": 3767,
+          "embedded": true
+        },
+        {
+          "id": "jw-117",
+          "slug": "117",
+          "num": "117화",
+          "title": "제117화. 단일 통화의 가격",
+          "chars": 3680,
+          "embedded": true
+        },
+        {
+          "id": "jw-118",
+          "slug": "118",
+          "num": "118화",
+          "title": "제118화. 통화 주권의 비용",
+          "chars": 3655,
+          "embedded": true
+        },
+        {
+          "id": "jw-119",
+          "slug": "119",
+          "num": "119화",
+          "title": "제119화. 1972년의 다른 길",
+          "chars": 3623,
+          "embedded": true
+        },
+        {
+          "id": "jw-120",
+          "slug": "120",
+          "num": "120화",
+          "title": "제120화. 기숙사 이층 침대와 급여표",
+          "chars": 3652,
+          "embedded": true
+        },
+        {
+          "id": "jw-121",
+          "slug": "121",
+          "num": "121화",
+          "title": "제121화. 송금 영수증의 무게",
+          "chars": 3691,
+          "embedded": true
+        },
+        {
+          "id": "jw-122",
+          "slug": "122",
+          "num": "122화",
+          "title": "제122화. 고향에서 온 편지",
+          "chars": 3642,
+          "embedded": true
+        },
+        {
+          "id": "jw-123",
+          "slug": "123",
+          "num": "123화",
+          "title": "제123화. 가장 낮은 곳의 보고서",
+          "chars": 3635,
+          "embedded": true
+        },
+        {
+          "id": "jw-124",
+          "slug": "124",
+          "num": "124화",
+          "title": "제124화. 낯익은 목소리",
+          "chars": 3635,
+          "embedded": true
+        },
+        {
+          "id": "jw-125",
+          "slug": "125",
+          "num": "125화",
+          "title": "제125화. 송부낭(送付囊)과 시세",
+          "chars": 3623,
+          "embedded": true
+        },
+        {
+          "id": "jw-126",
+          "slug": "126",
+          "num": "126화",
+          "title": "제126화. 송부낭과 경부운하",
+          "chars": 3842,
+          "embedded": true
+        },
+        {
+          "id": "jw-127",
+          "slug": "127",
+          "num": "127화",
+          "title": "제127화. 물류비 절감의 뒷면",
+          "chars": 3691,
+          "embedded": true
+        },
+        {
+          "id": "jw-128",
+          "slug": "128",
+          "num": "128화",
+          "title": "제128화. 녹조 정화비와 숨겨진 원장",
+          "chars": 3711,
+          "embedded": true
+        },
+        {
+          "id": "jw-129",
+          "slug": "129",
+          "num": "129화",
+          "title": "제129화. 특수목적법인의 미로",
+          "chars": 3700,
+          "embedded": true
+        },
+        {
+          "id": "jw-130",
+          "slug": "130",
+          "num": "130화",
+          "title": "제130화. 갑문 위의 셈법",
+          "chars": 3741,
+          "embedded": true
+        },
+        {
+          "id": "jw-131",
+          "slug": "131",
+          "num": "131화",
+          "title": "제131화. 두 권의 결산서",
+          "chars": 5193,
+          "embedded": true
+        },
+        {
+          "id": "jw-132",
+          "slug": "132",
+          "num": "132화",
+          "title": "제132화. 시세표의 그림자",
+          "chars": 3894,
+          "embedded": true
+        },
+        {
+          "id": "jw-133",
+          "slug": "133",
+          "num": "133화",
+          "title": "제133화. 고원의 등급표",
+          "chars": 3652,
+          "embedded": true
+        },
+        {
+          "id": "jw-134",
+          "slug": "134",
+          "num": "134화",
+          "title": "제134화. STEEP의 빈칸",
+          "chars": 3686,
+          "embedded": true
+        },
         {
           "id": "jw-135",
           "slug": "135",
           "num": "135화",
           "title": "제135화. 동토가 녹는 밤",
-          "chars": 3912,
+          "chars": 3972,
+          "embedded": true
+        },
+        {
+          "id": "jw-136",
+          "slug": "136",
+          "num": "136화",
+          "title": "제136화. 생존의 단가",
+          "chars": 3818,
+          "embedded": true
+        },
+        {
+          "id": "jw-137",
+          "slug": "137",
+          "num": "137화",
+          "title": "제137화. 시나리오 수정안",
+          "chars": 3720,
+          "embedded": true
+        },
+        {
+          "id": "jw-138",
+          "slug": "138",
+          "num": "138화",
+          "title": "제138화. 고원의 아침과 빈칸 없는 부본",
+          "chars": 3655,
+          "embedded": true
+        },
+        {
+          "id": "jw-139",
+          "slug": "139",
+          "num": "139화",
+          "title": "제139화. 전뇌의 시대 예고",
+          "chars": 3700,
+          "embedded": true
+        },
+        {
+          "id": "jw-140",
+          "slug": "140",
+          "num": "140화",
+          "title": "제140화. 죽음의 세 가지 등급",
+          "chars": 3695,
+          "embedded": true
+        },
+        {
+          "id": "jw-141",
+          "slug": "141",
+          "num": "141화",
+          "title": "제141화. 의체 세 벌을 입는 사내",
+          "chars": 3637,
+          "embedded": true
+        },
+        {
+          "id": "jw-142",
+          "slug": "142",
+          "num": "142화",
+          "title": "제142화. 죽으면 진짜 죽는 곳",
+          "chars": 3820,
+          "embedded": true
+        },
+        {
+          "id": "jw-143",
+          "slug": "143",
+          "num": "143화",
+          "title": "제143화. 유령 순례자 1,400명의 원장",
+          "chars": 3682,
+          "embedded": true
+        },
+        {
+          "id": "jw-144",
+          "slug": "144",
+          "num": "144화",
+          "title": "제144화. 기록 시장의 호가표",
+          "chars": 3671,
+          "embedded": true
+        },
+        {
+          "id": "jw-145",
+          "slug": "145",
+          "num": "145화",
+          "title": "제145화. 자산운용본부 78층의 금고",
+          "chars": 3845,
+          "embedded": true
+        },
+        {
+          "id": "jw-146",
+          "slug": "146",
+          "num": "146화",
+          "title": "제146화. 약관 제14조의 역산",
+          "chars": 3691,
+          "embedded": true
+        },
+        {
+          "id": "jw-147",
+          "slug": "147",
+          "num": "147화",
+          "title": "제147화. 마지막 순례역의 인사",
+          "chars": 3676,
+          "embedded": true
+        },
+        {
+          "id": "jw-148",
+          "slug": "148",
+          "num": "148화",
+          "title": "제148화. 네 장의 영수증",
+          "chars": 3925,
+          "embedded": true
+        },
+        {
+          "id": "jw-149",
+          "slug": "149",
+          "num": "149화",
+          "title": "제149화. 오타가 아니었던 네 글자",
+          "chars": 3869,
+          "embedded": true
+        },
+        {
+          "id": "jw-150",
+          "slug": "150",
+          "num": "150화",
+          "title": "제150화. 영수증의 수신처",
+          "chars": 4716,
+          "embedded": true
+        },
+        {
+          "id": "jw-151",
+          "slug": "151",
+          "num": "151화",
+          "title": "제151화. 39년 만의 봄바람",
+          "chars": 3696,
+          "embedded": true
+        },
+        {
+          "id": "jw-152",
+          "slug": "152",
+          "num": "152화",
+          "title": "제152화. 양쪽 계좌에 찍힌 같은 지문",
+          "chars": 3789,
+          "embedded": true
+        },
+        {
+          "id": "jw-153",
+          "slug": "153",
+          "num": "153화",
+          "title": "제153화. 경매장의 호가창",
+          "chars": 3799,
+          "embedded": true
+        },
+        {
+          "id": "jw-154",
+          "slug": "154",
+          "num": "154화",
+          "title": "제154화. 자정의 동시 동결",
+          "chars": 3636,
+          "embedded": true
+        },
+        {
+          "id": "jw-155",
+          "slug": "155",
+          "num": "155화",
+          "title": "제155화. 아홉 시 십사 분의 개표 전야",
+          "chars": 3692,
+          "embedded": true
+        },
+        {
+          "id": "jw-156",
+          "slug": "156",
+          "num": "156화",
+          "title": "제156화. 39년 만의 한 표",
+          "chars": 3654,
+          "embedded": true
+        },
+        {
+          "id": "jw-157",
+          "slug": "157",
+          "num": "157화",
+          "title": "제157화. 명동의 위안화 전광판",
+          "chars": 3603,
+          "embedded": true
+        },
+        {
+          "id": "jw-158",
+          "slug": "158",
+          "num": "158화",
+          "title": "제158화. 담보 목록에 숨은 특허권",
+          "chars": 3694,
+          "embedded": true
+        },
+        {
+          "id": "jw-159",
+          "slug": "159",
+          "num": "159화",
+          "title": "제159화. 기재부 안방의 천명실",
+          "chars": 3673,
+          "embedded": true
+        },
+        {
+          "id": "jw-160",
+          "slug": "160",
+          "num": "160화",
+          "title": "제160화. 수탁 계좌의 거부권",
+          "chars": 3646,
+          "embedded": true
+        },
+        {
+          "id": "jw-161",
+          "slug": "161",
+          "num": "161화",
+          "title": "제161화. 9시 14분의 백지 서명식",
+          "chars": 3626,
+          "embedded": true
+        },
+        {
+          "id": "jw-162",
+          "slug": "162",
+          "num": "162화",
+          "title": "제162화. 종속의 단가와 51번째 주",
+          "chars": 3657,
+          "embedded": true
+        },
+        {
+          "id": "jw-163",
+          "slug": "163",
+          "num": "163화",
+          "title": "제163화. 51번째 주의 성조기",
+          "chars": 3691,
+          "embedded": true
+        },
+        {
+          "id": "jw-164",
+          "slug": "164",
+          "num": "164화",
+          "title": "제164화. 룩킹글래스의 방화벽",
+          "chars": 3780,
+          "embedded": true
+        },
+        {
+          "id": "jw-165",
+          "slug": "165",
+          "num": "165화",
+          "title": "제165화. 연방 세법의 구멍",
+          "chars": 3694,
+          "embedded": true
+        },
+        {
+          "id": "jw-166",
+          "slug": "166",
+          "num": "166화",
+          "title": "제166화. IRS 특별감사관의 영장",
+          "chars": 3753,
+          "embedded": true
+        },
+        {
+          "id": "jw-167",
+          "slug": "167",
+          "num": "167화",
+          "title": "제167화. 51번째 별의 단가",
+          "chars": 3772,
+          "embedded": true
+        },
+        {
+          "id": "jw-168",
+          "slug": "168",
+          "num": "168화",
+          "title": "제168화. 달러로 계산된 국경",
+          "chars": 3879,
+          "embedded": true
+        },
+        {
+          "id": "jw-169",
+          "slug": "169",
+          "num": "169화",
+          "title": "제169화. 4강의 도장",
+          "chars": 3721,
+          "embedded": true
+        },
+        {
+          "id": "jw-170",
+          "slug": "170",
+          "num": "170화",
+          "title": "제170화. 경매장의 입찰자들",
+          "chars": 3639,
+          "embedded": true
+        },
+        {
+          "id": "jw-171",
+          "slug": "171",
+          "num": "171화",
+          "title": "제171화. 중립의 대차대조표",
+          "chars": 3717,
+          "embedded": true
+        },
+        {
+          "id": "jw-172",
+          "slug": "172",
+          "num": "172화",
+          "title": "제172화. 세 번째 입찰서",
+          "chars": 3704,
+          "embedded": true
+        },
+        {
+          "id": "jw-173",
+          "slug": "173",
+          "num": "173화",
+          "title": "제173화. 경매장의 불빛",
+          "chars": 3675,
+          "embedded": true
+        },
+        {
+          "id": "jw-174",
+          "slug": "174",
+          "num": "174화",
+          "title": "제174화. 세 나라의 총구",
+          "chars": 3712,
+          "embedded": true
+        },
+        {
+          "id": "jw-175",
+          "slug": "175",
+          "num": "175화",
+          "title": "제175화. 강제 접속 해제",
+          "chars": 3672,
+          "embedded": true
+        },
+        {
+          "id": "jw-176",
+          "slug": "176",
+          "num": "176화",
+          "title": "제176화. 사망 선고 뒤의 정적",
+          "chars": 3704,
+          "embedded": true
+        },
+        {
+          "id": "jw-177",
+          "slug": "177",
+          "num": "177화",
+          "title": "제177화. 너무 높은 해상도",
+          "chars": 3761,
+          "embedded": true
+        },
+        {
+          "id": "jw-178",
+          "slug": "178",
+          "num": "178화",
+          "title": "제178화. 원격 신체의 청구서",
+          "chars": 3673,
+          "embedded": true
+        },
+        {
+          "id": "jw-179",
+          "slug": "179",
+          "num": "179화",
+          "title": "제179화. 오수진의 영수증",
+          "chars": 3701,
+          "embedded": true
+        },
+        {
+          "id": "jw-180",
+          "slug": "180",
+          "num": "180화",
+          "title": "제180화. 09:14의 원래 뜻",
+          "chars": 3653,
+          "embedded": true
+        },
+        {
+          "id": "jw-181",
+          "slug": "181",
+          "num": "181화",
+          "title": "제181화. 열두 개의 젓가락질",
+          "chars": 3738,
+          "embedded": true
+        },
+        {
+          "id": "jw-182",
+          "slug": "182",
+          "num": "182화",
+          "title": "제182화. 먼저 와 있던 사람",
+          "chars": 3653,
+          "embedded": true
+        },
+        {
+          "id": "jw-183",
+          "slug": "183",
+          "num": "183화",
+          "title": "제183화. 첫 번째 생존자",
+          "chars": 3645,
+          "embedded": true
+        },
+        {
+          "id": "jw-184",
+          "slug": "184",
+          "num": "184화",
+          "title": "제184화. 왜 내 이름을 먼저 알았나",
+          "chars": 3658,
+          "embedded": true
+        },
+        {
+          "id": "jw-185",
+          "slug": "185",
+          "num": "185화",
+          "title": "제185화. 세 가지 젓가락질의 무게",
+          "chars": 3676,
+          "embedded": true
+        },
+        {
+          "id": "jw-186",
+          "slug": "186",
+          "num": "186화",
+          "title": "제186화. 본가의 어머니와 빈 방",
+          "chars": 3629,
+          "embedded": true
+        },
+        {
+          "id": "jw-187",
+          "slug": "187",
+          "num": "187화",
+          "title": "제187화. 서고의 빈칸",
+          "chars": 3652,
+          "embedded": true
+        },
+        {
+          "id": "jw-188",
+          "slug": "188",
+          "num": "188화",
+          "title": "제188화. 석회화의 좌표",
+          "chars": 3677,
+          "embedded": true
+        },
+        {
+          "id": "jw-189",
+          "slug": "189",
+          "num": "189화",
+          "title": "제189화. 차폐된 은신처",
+          "chars": 3684,
+          "embedded": true
+        },
+        {
+          "id": "jw-190",
+          "slug": "190",
+          "num": "190화",
+          "title": "제190화. 인출되는 기억들",
+          "chars": 3743,
+          "embedded": true
+        },
+        {
+          "id": "jw-191",
+          "slug": "191",
+          "num": "191화",
+          "title": "제191화. 역추적의 대가",
+          "chars": 3725,
+          "embedded": true
+        },
+        {
+          "id": "jw-192",
+          "slug": "192",
+          "num": "192화",
+          "title": "제192화. 송부 물류 통로",
+          "chars": 3696,
+          "embedded": true
+        },
+        {
+          "id": "jw-193",
+          "slug": "193",
+          "num": "193화",
+          "title": "제193화. 기억의 영수증",
+          "chars": 3668,
+          "embedded": true
+        },
+        {
+          "id": "jw-194",
+          "slug": "194",
+          "num": "194화",
+          "title": "제194화. 서른두 해의 정산서",
+          "chars": 3648,
+          "embedded": true
+        },
+        {
+          "id": "jw-195",
+          "slug": "195",
+          "num": "195화",
+          "title": "제195화. 열린 문과 세 명의 발걸음",
+          "chars": 3684,
+          "embedded": true
+        },
+        {
+          "id": "jw-196",
+          "slug": "196",
+          "num": "196화",
+          "title": "제196화. 반환된 담보",
+          "chars": 3686,
+          "embedded": true
+        },
+        {
+          "id": "jw-197",
+          "slug": "197",
+          "num": "197화",
+          "title": "제197화. 가장 비싼 세계의 풍경",
+          "chars": 3676,
+          "embedded": true
+        },
+        {
+          "id": "jw-198",
+          "slug": "198",
+          "num": "198화",
+          "title": "제198화. 대사료원 카탈로그의 최상단",
+          "chars": 3691,
+          "embedded": true
+        },
+        {
+          "id": "jw-199",
+          "slug": "199",
+          "num": "199화",
+          "title": "제199화. 09:14 직전의 통로",
+          "chars": 3699,
+          "embedded": true
+        },
+        {
+          "id": "jw-200",
+          "slug": "200",
+          "num": "200화",
+          "title": "제200화. 고대 분기의 문",
+          "chars": 3683,
+          "embedded": true
+        },
+        {
+          "id": "jw-201",
+          "slug": "201",
+          "num": "201화",
+          "title": "제201화. 번지지 않는 간판",
+          "chars": 3974,
+          "embedded": true
+        },
+        {
+          "id": "jw-202",
+          "slug": "202",
+          "num": "202화",
+          "title": "제202화. 표준 렌더링 모델",
+          "chars": 4269,
+          "embedded": true
+        },
+        {
+          "id": "jw-203",
+          "slug": "203",
+          "num": "203화",
+          "title": "제203화. 껍데기를 찢고 넘어가다",
+          "chars": 4001,
+          "embedded": true
+        },
+        {
+          "id": "jw-204",
+          "slug": "204",
+          "num": "204화",
+          "title": "제204화. 삼국의 세관",
+          "chars": 3760,
+          "embedded": true
+        },
+        {
+          "id": "jw-205",
+          "slug": "205",
+          "num": "205화",
+          "title": "제205화. 세 가지 화폐, 세 개의 셈법",
+          "chars": 3632,
+          "embedded": true
+        },
+        {
+          "id": "jw-206",
+          "slug": "206",
+          "num": "206화",
+          "title": "제206화. 조공이라는 이름의 환율",
+          "chars": 3676,
+          "embedded": true
+        },
+        {
+          "id": "jw-207",
+          "slug": "207",
+          "num": "207화",
+          "title": "제207화. 고위 관람석의 그림자",
+          "chars": 5602,
+          "embedded": true
+        },
+        {
+          "id": "jw-208",
+          "slug": "208",
+          "num": "208화",
+          "title": "제208화. 관람료를 올리는 전쟁",
+          "chars": 4404,
+          "embedded": true
+        },
+        {
+          "id": "jw-209",
+          "slug": "209",
+          "num": "209화",
+          "title": "제209화. VIP 석의 침묵",
+          "chars": 3695,
+          "embedded": true
+        },
+        {
+          "id": "jw-210",
+          "slug": "210",
+          "num": "210화",
+          "title": "제210화. 가장 비싼 구경거리",
+          "chars": 3749,
+          "embedded": true
+        },
+        {
+          "id": "jw-211",
+          "slug": "211",
+          "num": "211화",
+          "title": "제211화. 고려의 문턱으로",
+          "chars": 3686,
+          "embedded": true
+        },
+        {
+          "id": "jw-212",
+          "slug": "212",
+          "num": "212화",
+          "title": "제212화. 개경의 2026년",
+          "chars": 3670,
+          "embedded": true
+        },
+        {
+          "id": "jw-213",
+          "slug": "213",
+          "num": "213화",
+          "title": "제213화. 고려국채와 왕실 도서관",
+          "chars": 3730,
+          "embedded": true
+        },
+        {
+          "id": "jw-214",
+          "slug": "214",
+          "num": "214화",
+          "title": "제214화. 그대 같은 사람이 가끔 온다",
+          "chars": 3679,
+          "embedded": true
+        },
+        {
+          "id": "jw-215",
+          "slug": "215",
+          "num": "215화",
+          "title": "제215화. 고려 태조 19년의 밀약",
+          "chars": 3643,
+          "embedded": true
+        },
+        {
+          "id": "jw-216",
+          "slug": "216",
+          "num": "216화",
+          "title": "제216화. 현왕의 고독한 셈법",
+          "chars": 3686,
+          "embedded": true
+        },
+        {
+          "id": "jw-217",
+          "slug": "217",
+          "num": "217화",
+          "title": "제217화. 계약의 끝자리",
+          "chars": 3681,
+          "embedded": true
+        },
+        {
+          "id": "jw-218",
+          "slug": "218",
+          "num": "218화",
+          "title": "제218화. 벽란도의 마지막 등불",
+          "chars": 3658,
+          "embedded": true
+        },
+        {
+          "id": "jw-219",
+          "slug": "219",
+          "num": "219화",
+          "title": "제219화. 23만 년의 시차",
+          "chars": 3897,
+          "embedded": true
+        },
+        {
+          "id": "jw-220",
+          "slug": "220",
+          "num": "220화",
+          "title": "제220화. 삼국지처럼 읽히는 한반도",
+          "chars": 3673,
+          "embedded": true
+        },
+        {
+          "id": "jw-221",
+          "slug": "221",
+          "num": "221화",
+          "title": "제221화. 별점 4.8점",
+          "chars": 3653,
+          "embedded": true
+        },
+        {
+          "id": "jw-222",
+          "slug": "222",
+          "num": "222화",
+          "title": "제222화. 비극의 소비자들",
+          "chars": 3667,
+          "embedded": true
+        },
+        {
+          "id": "jw-223",
+          "slug": "223",
+          "num": "223화",
+          "title": "제223화. 4.8점의 반란",
+          "chars": 3685,
+          "embedded": true
+        },
+        {
+          "id": "jw-224",
+          "slug": "224",
+          "num": "224화",
+          "title": "제224화. 기본우주의 결재판",
+          "chars": 3807,
+          "embedded": true
+        },
+        {
+          "id": "jw-225",
+          "slug": "225",
+          "num": "225화",
+          "title": "제225화. 집으로 가는 차비",
+          "chars": 3748,
           "embedded": true
         },
         {
@@ -98,7 +1890,111 @@
           "num": "226화",
           "title": "제226화. 별점 4.8점의 잔상",
           "chars": 3574,
-          "embedded": false
+          "embedded": true
+        },
+        {
+          "id": "jw-227",
+          "slug": "227",
+          "num": "227화",
+          "title": "제227화. 어긋나는 지하 4층",
+          "chars": 3691,
+          "embedded": true
+        },
+        {
+          "id": "jw-228",
+          "slug": "228",
+          "num": "228화",
+          "title": "제228화. 윤태호 위원장의 호출",
+          "chars": 3742,
+          "embedded": true
+        },
+        {
+          "id": "jw-229",
+          "slug": "229",
+          "num": "229화",
+          "title": "제229화. 우면동 104동 702호의 밤",
+          "chars": 3670,
+          "embedded": true
+        },
+        {
+          "id": "jw-230",
+          "slug": "230",
+          "num": "230화",
+          "title": "제230화. 브로커의 청구서",
+          "chars": 3673,
+          "embedded": true
+        },
+        {
+          "id": "jw-231",
+          "slug": "231",
+          "num": "231화",
+          "title": "제231화. 서고의 탈주",
+          "chars": 3664,
+          "embedded": true
+        },
+        {
+          "id": "jw-232",
+          "slug": "232",
+          "num": "232화",
+          "title": "제232화. 기록이 굳는 법칙",
+          "chars": 3675,
+          "embedded": true
+        },
+        {
+          "id": "jw-233",
+          "slug": "233",
+          "num": "233화",
+          "title": "제233화. 소송장이 된 보고서",
+          "chars": 3652,
+          "embedded": true
+        },
+        {
+          "id": "jw-234",
+          "slug": "234",
+          "num": "234화",
+          "title": "제234화. 각자의 셈법",
+          "chars": 3690,
+          "embedded": true
+        },
+        {
+          "id": "jw-235",
+          "slug": "235",
+          "num": "235화",
+          "title": "제235화. 서하진의 선택",
+          "chars": 3638,
+          "embedded": true
+        },
+        {
+          "id": "jw-236",
+          "slug": "236",
+          "num": "236화",
+          "title": "제236화. 서른 명 선배들의 서명",
+          "chars": 3676,
+          "embedded": true
+        },
+        {
+          "id": "jw-237",
+          "slug": "237",
+          "num": "237화",
+          "title": "제237화. 영구 동결의 회계학",
+          "chars": 3601,
+          "embedded": true
+        },
+        {
+          "id": "jw-238",
+          "slug": "238",
+          "num": "238화",
+          "title": "제238화. 마지막 엄호",
+          "chars": 3660,
+          "embedded": true
+        },
+        {
+          "id": "jw-239",
+          "slug": "239",
+          "num": "239화",
+          "title": "제239화. 제412호 보고서, 변동기록",
+          "chars": 3714,
+          "embedded": true
         },
         {
           "id": "jw-240",
@@ -106,7 +2002,79 @@
           "num": "240화",
           "title": "제240화. 제412호 기안 용지",
           "chars": 3670,
-          "embedded": false
+          "embedded": true
+        },
+        {
+          "id": "jw-241",
+          "slug": "241",
+          "num": "241화",
+          "title": "제241화. 입증된 사실과 비워 둔 칸",
+          "chars": 3678,
+          "embedded": true
+        },
+        {
+          "id": "jw-242",
+          "slug": "242",
+          "num": "242화",
+          "title": "제242화. 서른한 줄의 변명",
+          "chars": 3637,
+          "embedded": true
+        },
+        {
+          "id": "jw-243",
+          "slug": "243",
+          "num": "243화",
+          "title": "제243화. 차비의 최종 정산",
+          "chars": 3662,
+          "embedded": true
+        },
+        {
+          "id": "jw-244",
+          "slug": "244",
+          "num": "244화",
+          "title": "제244화. 연대 증언부",
+          "chars": 3894,
+          "embedded": true
+        },
+        {
+          "id": "jw-245",
+          "slug": "245",
+          "num": "245화",
+          "title": "제245화. 마지막 줄",
+          "chars": 3748,
+          "embedded": true
+        },
+        {
+          "id": "jw-246",
+          "slug": "246",
+          "num": "246화",
+          "title": "제246화. 오전 9시 14분",
+          "chars": 3813,
+          "embedded": true
+        },
+        {
+          "id": "jw-247",
+          "slug": "247",
+          "num": "247화",
+          "title": "제247화. 의무실의 노인",
+          "chars": 3693,
+          "embedded": true
+        },
+        {
+          "id": "jw-248",
+          "slug": "248",
+          "num": "248화",
+          "title": "제248화. 출장비 정산 완료",
+          "chars": 3799,
+          "embedded": true
+        },
+        {
+          "id": "jw-249",
+          "slug": "249",
+          "num": "249화",
+          "title": "제249화. 일요일 저녁 통화",
+          "chars": 3689,
+          "embedded": true
         },
         {
           "id": "jw-250",
@@ -114,14 +2082,230 @@
           "num": "250화",
           "title": "제250화. 열람 권한 없음 (본편 완결)",
           "chars": 3672,
-          "embedded": false
+          "embedded": true
+        },
+        {
+          "id": "jw-251",
+          "slug": "251",
+          "num": "251화",
+          "title": "제251화. 외전 1부 · 통일원 지폐",
+          "chars": 2700,
+          "embedded": true
+        },
+        {
+          "id": "jw-252",
+          "slug": "252",
+          "num": "252화",
+          "title": "제252화. 외전 1부 · 환전 창구의 사십 년",
+          "chars": 2825,
+          "embedded": true
+        },
+        {
+          "id": "jw-253",
+          "slug": "253",
+          "num": "253화",
+          "title": "제253화. 외전 1부 · 젓가락이 기억하는 화폐",
+          "chars": 2948,
+          "embedded": true
+        },
+        {
+          "id": "jw-254",
+          "slug": "254",
+          "num": "254화",
+          "title": "제254화. 외전 1부 · 2009년, 하얀 천장",
+          "chars": 2930,
+          "embedded": true
+        },
+        {
+          "id": "jw-255",
+          "slug": "255",
+          "num": "255화",
+          "title": "제255화. 외전 1부 · 세 개의 손",
+          "chars": 2562,
+          "embedded": true
+        },
+        {
+          "id": "jw-256",
+          "slug": "256",
+          "num": "256화",
+          "title": "제256화. 외전 1부 · 서른 번째 회중시계",
+          "chars": 2760,
+          "embedded": true
+        },
+        {
+          "id": "jw-257",
+          "slug": "257",
+          "num": "257화",
+          "title": "제257화. 외전 1부 · 템플릿 납품 지침",
+          "chars": 3033,
+          "embedded": true
+        },
+        {
+          "id": "jw-258",
+          "slug": "258",
+          "num": "258화",
+          "title": "제258화. 외전 1부 · 2025년 9월 2일",
+          "chars": 2969,
+          "embedded": true
+        },
+        {
+          "id": "jw-259",
+          "slug": "259",
+          "num": "259화",
+          "title": "제259화. 외전 1부 · 직무대행의 결재",
+          "chars": 3056,
+          "embedded": true
+        },
+        {
+          "id": "jw-260",
+          "slug": "260",
+          "num": "260화",
+          "title": "제260화. 외전 1부 · 대성상가 402호",
+          "chars": 2648,
+          "embedded": true
+        },
+        {
+          "id": "jw-261",
+          "slug": "261",
+          "num": "261화",
+          "title": "제261화. 외전 1부 · 위탁 서울",
+          "chars": 2865,
+          "embedded": true
+        },
+        {
+          "id": "jw-262",
+          "slug": "262",
+          "num": "262화",
+          "title": "제262화. 외전 1부 · 또 하나의 강해율",
+          "chars": 2895,
+          "embedded": true
+        },
+        {
+          "id": "jw-263",
+          "slug": "263",
+          "num": "263화",
+          "title": "제263화. 외전 1부 · 지침서는 큐시트였다",
+          "chars": 2995,
+          "embedded": true
+        },
+        {
+          "id": "jw-264",
+          "slug": "264",
+          "num": "264화",
+          "title": "제264화. 외전 1부 · 바깥의 관제",
+          "chars": 2951,
+          "embedded": true
         },
         {
           "id": "jw-265",
           "slug": "265",
           "num": "265화",
           "title": "제265화. 외전 1부 · 분담금의 경로",
-          "chars": 3302,
+          "chars": 3391,
+          "embedded": true
+        },
+        {
+          "id": "jw-266",
+          "slug": "266",
+          "num": "266화",
+          "title": "제266화. 외전 1부 · 서명 #19",
+          "chars": 3091,
+          "embedded": true
+        },
+        {
+          "id": "jw-267",
+          "slug": "267",
+          "num": "267화",
+          "title": "제267화. 외전 1부 · 붕괴하지 않은 다리",
+          "chars": 2943,
+          "embedded": true
+        },
+        {
+          "id": "jw-268",
+          "slug": "268",
+          "num": "268화",
+          "title": "제268화. 외전 1부 · 예정된 죽음",
+          "chars": 2860,
+          "embedded": true
+        },
+        {
+          "id": "jw-269",
+          "slug": "269",
+          "num": "269화",
+          "title": "제269화. 외전 1부 · 자기 장부",
+          "chars": 2859,
+          "embedded": true
+        },
+        {
+          "id": "jw-270",
+          "slug": "270",
+          "num": "270화",
+          "title": "제270화. 외전 1부 · 제001호 기안",
+          "chars": 3086,
+          "embedded": true
+        },
+        {
+          "id": "jw-271",
+          "slug": "271",
+          "num": "271화",
+          "title": "제271화. 외전 1부 · 송출실",
+          "chars": 2821,
+          "embedded": true
+        },
+        {
+          "id": "jw-272",
+          "slug": "272",
+          "num": "272화",
+          "title": "제272화. 외전 1부 · 역방향",
+          "chars": 2803,
+          "embedded": true
+        },
+        {
+          "id": "jw-273",
+          "slug": "273",
+          "num": "273화",
+          "title": "제273화. 외전 1부 · 원적 증명",
+          "chars": 2780,
+          "embedded": true
+        },
+        {
+          "id": "jw-274",
+          "slug": "274",
+          "num": "274화",
+          "title": "제274화. 외전 1부 · 지침 송출 중단",
+          "chars": 3038,
+          "embedded": true
+        },
+        {
+          "id": "jw-275",
+          "slug": "275",
+          "num": "275화",
+          "title": "제275화. 외전 1부 · 차비 없는 귀환 (외전 1부 완결)",
+          "chars": 2794,
+          "embedded": true
+        },
+        {
+          "id": "jw-276",
+          "slug": "276",
+          "num": "276화",
+          "title": "제276화. 외전 2부 · 결핍 없는 저녁",
+          "chars": 3138,
+          "embedded": true
+        },
+        {
+          "id": "jw-277",
+          "slug": "277",
+          "num": "277화",
+          "title": "제277화. 외전 2부 · 해임된 편집자",
+          "chars": 3327,
+          "embedded": true
+        },
+        {
+          "id": "jw-278",
+          "slug": "278",
+          "num": "278화",
+          "title": "제278화. 외전 2부 · 대기실의 두 사람",
+          "chars": 3131,
           "embedded": true
         },
         {
@@ -130,7 +2314,7 @@
           "num": "279화",
           "title": "제279화. 외전 2부 · 심계원 제2법정",
           "chars": 2877,
-          "embedded": false
+          "embedded": true
         },
         {
           "id": "jw-280",
@@ -138,14 +2322,126 @@
           "num": "280화",
           "title": "제280화. 외전 2부 · 차비 계정",
           "chars": 3175,
-          "embedded": false
+          "embedded": true
+        },
+        {
+          "id": "jw-281",
+          "slug": "281",
+          "num": "281화",
+          "title": "제281화. 외전 2부 · 편집자의 진술",
+          "chars": 2980,
+          "embedded": true
+        },
+        {
+          "id": "jw-282",
+          "slug": "282",
+          "num": "282화",
+          "title": "제282화. 외전 2부 · 관측 증언",
+          "chars": 3009,
+          "embedded": true
+        },
+        {
+          "id": "jw-283",
+          "slug": "283",
+          "num": "283화",
+          "title": "제283화. 외전 2부 · 숫자 사이",
+          "chars": 2746,
+          "embedded": true
+        },
+        {
+          "id": "jw-284",
+          "slug": "284",
+          "num": "284화",
+          "title": "제284화. 외전 2부 · 1층위 접촉 기록",
+          "chars": 2929,
+          "embedded": true
+        },
+        {
+          "id": "jw-285",
+          "slug": "285",
+          "num": "285화",
+          "title": "제285화. 외전 2부 · 편집자의 열쇠",
+          "chars": 2597,
+          "embedded": true
+        },
+        {
+          "id": "jw-286",
+          "slug": "286",
+          "num": "286화",
+          "title": "제286화. 외전 2부 · 열지 않을 권리",
+          "chars": 2276,
+          "embedded": true
+        },
+        {
+          "id": "jw-287",
+          "slug": "287",
+          "num": "287화",
+          "title": "제287화. 외전 2부 · 관리 회랑",
+          "chars": 2962,
+          "embedded": true
+        },
+        {
+          "id": "jw-288",
+          "slug": "288",
+          "num": "288화",
+          "title": "제288화. 외전 2부 · 위를 올려다보는 자",
+          "chars": 2813,
+          "embedded": true
+        },
+        {
+          "id": "jw-289",
+          "slug": "289",
+          "num": "289화",
+          "title": "제289화. 외전 2부 · 판결",
+          "chars": 3452,
+          "embedded": true
+        },
+        {
+          "id": "jw-290",
+          "slug": "290",
+          "num": "290화",
+          "title": "제290화. 외전 2부 · 정리반",
+          "chars": 3392,
+          "embedded": true
+        },
+        {
+          "id": "jw-291",
+          "slug": "291",
+          "num": "291화",
+          "title": "제291화. 외전 2부 · C구역",
+          "chars": 2844,
+          "embedded": true
+        },
+        {
+          "id": "jw-292",
+          "slug": "292",
+          "num": "292화",
+          "title": "제292화. 외전 2부 · 첫 장부",
+          "chars": 3126,
+          "embedded": true
+        },
+        {
+          "id": "jw-293",
+          "slug": "293",
+          "num": "293화",
+          "title": "제293화. 외전 2부 · 갚을 것",
+          "chars": 2961,
+          "embedded": true
         },
         {
           "id": "jw-294",
           "slug": "294",
           "num": "294화",
           "title": "제294화. 외전 2부 · 정리반의 밤",
-          "chars": 2882,
+          "chars": 2948,
+          "embedded": true
+        },
+        {
+          "id": "jw-295",
+          "slug": "295",
+          "num": "295화",
+          "title": "제295화. 외전 2부 · 계속 기록 중",
+          "chars": 3271,
           "embedded": true
         },
         {
@@ -153,7 +2449,39 @@
           "slug": "296",
           "num": "296화",
           "title": "제296화. 외전 2부 · 서른두 번째",
-          "chars": 3275,
+          "chars": 3347,
+          "embedded": true
+        },
+        {
+          "id": "jw-297",
+          "slug": "297",
+          "num": "297화",
+          "title": "제297화. 외전 2부 · 마지막 리뷰 초안",
+          "chars": 3348,
+          "embedded": true
+        },
+        {
+          "id": "jw-298",
+          "slug": "298",
+          "num": "298화",
+          "title": "제298화. 외전 2부 · 공개열람실 폐관 공지",
+          "chars": 2898,
+          "embedded": true
+        },
+        {
+          "id": "jw-299",
+          "slug": "299",
+          "num": "299화",
+          "title": "제299화. 외전 2부 · 마지막 리뷰",
+          "chars": 3033,
+          "embedded": true
+        },
+        {
+          "id": "jw-300",
+          "slug": "300",
+          "num": "300화",
+          "title": "제300화. 외전 2부 · 제3열람대 (외전 완결)",
+          "chars": 4948,
           "embedded": true
         }
       ]
@@ -161,16 +2489,1592 @@
     {
       "id": "ito",
       "title": "이토의 아들 - 제국의 장부",
-      "status": "200화 완결",
-      "note": "대표·완결 3편 선공개 (1~101화 로컬 원고 및 나머지 회차 추가 가능)",
+      "status": "완결 · 총 200화 전편 수록",
+      "note": "1화~200화 전편 본문 수록",
       "episodes": [
+        {
+          "id": "ito-001",
+          "slug": "001",
+          "num": "1화",
+          "title": "1화 - 태어나 보니 블루칩이었다",
+          "chars": 8134,
+          "embedded": true
+        },
+        {
+          "id": "ito-002",
+          "slug": "002",
+          "num": "2화",
+          "title": "2화 - 장부를 사는 남자",
+          "chars": 6330,
+          "embedded": true
+        },
+        {
+          "id": "ito-003",
+          "slug": "003",
+          "num": "3화",
+          "title": "3화 - 아버지 이름은 팔지 않는다",
+          "chars": 7207,
+          "embedded": true
+        },
+        {
+          "id": "ito-004",
+          "slug": "004",
+          "num": "4화",
+          "title": "4화 - 돌아올 이름",
+          "chars": 8047,
+          "embedded": true
+        },
+        {
+          "id": "ito-005",
+          "slug": "005",
+          "num": "5화",
+          "title": "5화 - 돌아온 종이와 사라진 생선",
+          "chars": 8286,
+          "embedded": true
+        },
+        {
+          "id": "ito-006",
+          "slug": "006",
+          "num": "6화",
+          "title": "6화 - 스무 장 값",
+          "chars": 8504,
+          "embedded": true
+        },
+        {
+          "id": "ito-007",
+          "slug": "007",
+          "num": "7화",
+          "title": "7화 - 장부 밖에서 온 종이",
+          "chars": 7013,
+          "embedded": true
+        },
+        {
+          "id": "ito-008",
+          "slug": "008",
+          "num": "8화",
+          "title": "8화 - 열쇠 하나짜리 상자",
+          "chars": 6831,
+          "embedded": true
+        },
+        {
+          "id": "ito-009",
+          "slug": "009",
+          "num": "9화",
+          "title": "9화 - 같은 일 엔이 아니다",
+          "chars": 7741,
+          "embedded": true
+        },
+        {
+          "id": "ito-010",
+          "slug": "010",
+          "num": "10화",
+          "title": "10화 - 밥값을 잠그는 법",
+          "chars": 6310,
+          "embedded": true
+        },
+        {
+          "id": "ito-011",
+          "slug": "011",
+          "num": "11화",
+          "title": "11화 - 이름 옆에 붙은 사십 전",
+          "chars": 7145,
+          "embedded": true
+        },
+        {
+          "id": "ito-012",
+          "slug": "012",
+          "num": "12화",
+          "title": "12화 - 시부사와의 거절",
+          "chars": 7463,
+          "embedded": true
+        },
+        {
+          "id": "ito-013",
+          "slug": "013",
+          "num": "13화",
+          "title": "13화 - 돈을 맡기지 마세요",
+          "chars": 7147,
+          "embedded": true
+        },
+        {
+          "id": "ito-014",
+          "slug": "014",
+          "num": "14화",
+          "title": "014화. 삼십 전짜리 주인",
+          "chars": 8124,
+          "embedded": true
+        },
+        {
+          "id": "ito-015",
+          "slug": "015",
+          "num": "15화",
+          "title": "015화. 이 집은 무엇을 팝니까",
+          "chars": 8283,
+          "embedded": true
+        },
+        {
+          "id": "ito-016",
+          "slug": "016",
+          "num": "16화",
+          "title": "016화. 지갑을 닫는 순서",
+          "chars": 6986,
+          "embedded": true
+        },
+        {
+          "id": "ito-017",
+          "slug": "017",
+          "num": "17화",
+          "title": "017화. 싼값에 사라진 장날",
+          "chars": 7756,
+          "embedded": true
+        },
+        {
+          "id": "ito-018",
+          "slug": "018",
+          "num": "18화",
+          "title": "018화. 주머니를 건너지 않는 돈",
+          "chars": 6788,
+          "embedded": true
+        },
+        {
+          "id": "ito-019",
+          "slug": "019",
+          "num": "19화",
+          "title": "019화. 두 번째 이름을 쓰지 마시오",
+          "chars": 7367,
+          "embedded": true
+        },
+        {
+          "id": "ito-020",
+          "slug": "020",
+          "num": "20화",
+          "title": "020화. 삼백만 엔과 이 전",
+          "chars": 7079,
+          "embedded": true
+        },
+        {
+          "id": "ito-021",
+          "slug": "021",
+          "num": "21화",
+          "title": "021화. 한 사람 값의 조건",
+          "chars": 8442,
+          "embedded": true
+        },
+        {
+          "id": "ito-022",
+          "slug": "022",
+          "num": "22화",
+          "title": "022화. 이토께서 도우신다",
+          "chars": 6885,
+          "embedded": true
+        },
+        {
+          "id": "ito-023",
+          "slug": "023",
+          "num": "23화",
+          "title": "023화. 닫힌 쪽의 장부",
+          "chars": 7924,
+          "embedded": true
+        },
+        {
+          "id": "ito-024",
+          "slug": "024",
+          "num": "24화",
+          "title": "024화. 값을 붙이지 않은 장부",
+          "chars": 6734,
+          "embedded": true
+        },
+        {
+          "id": "ito-025",
+          "slug": "025",
+          "num": "25화",
+          "title": "025화. 원본에 없던 한 줄",
+          "chars": 7394,
+          "embedded": true
+        },
+        {
+          "id": "ito-026",
+          "slug": "026",
+          "num": "26화",
+          "title": "026화. 총리의 아들은 값이 다르다",
+          "chars": 6550,
+          "embedded": true
+        },
+        {
+          "id": "ito-027",
+          "slug": "027",
+          "num": "27화",
+          "title": "027화. 세 가지 소개료",
+          "chars": 7528,
+          "embedded": true
+        },
+        {
+          "id": "ito-028",
+          "slug": "028",
+          "num": "28화",
+          "title": "028화. 오지 않는 배의 이름",
+          "chars": 7004,
+          "embedded": true
+        },
+        {
+          "id": "ito-029",
+          "slug": "029",
+          "num": "29화",
+          "title": "029화. 맞는 셈이 거짓이 되는 날",
+          "chars": 6862,
+          "embedded": true
+        },
+        {
+          "id": "ito-030",
+          "slug": "030",
+          "num": "30화",
+          "title": "030화. 네 필을 다섯이라 부른 날",
+          "chars": 6735,
+          "embedded": true
+        },
+        {
+          "id": "ito-031",
+          "slug": "031",
+          "num": "31화",
+          "title": "031화. 어머니의 몫",
+          "chars": 7381,
+          "embedded": true
+        },
+        {
+          "id": "ito-032",
+          "slug": "032",
+          "num": "32화",
+          "title": "032화. 빈 의자 두 개",
+          "chars": 7863,
+          "embedded": true
+        },
+        {
+          "id": "ito-033",
+          "slug": "033",
+          "num": "33화",
+          "title": "033화. 삼 년치 마룻바닥",
+          "chars": 7727,
+          "embedded": true
+        },
+        {
+          "id": "ito-034",
+          "slug": "034",
+          "num": "34화",
+          "title": "034화. 국고에 아직 없는 돈",
+          "chars": 7393,
+          "embedded": true
+        },
+        {
+          "id": "ito-035",
+          "slug": "035",
+          "num": "35화",
+          "title": "035화. 첫 장에는 내 이름만 있었다",
+          "chars": 6899,
+          "embedded": true
+        },
+        {
+          "id": "ito-036",
+          "slug": "036",
+          "num": "36화",
+          "title": "036화. 새 상회에 달린 자물쇠",
+          "chars": 7076,
+          "embedded": true
+        },
+        {
+          "id": "ito-037",
+          "slug": "037",
+          "num": "37화",
+          "title": "037화. 팔 엔짜리 공장은 없다",
+          "chars": 7182,
+          "embedded": true
+        },
+        {
+          "id": "ito-038",
+          "slug": "038",
+          "num": "38화",
+          "title": "038화 - 빨간 줄을 지우는 값",
+          "chars": 7824,
+          "embedded": true
+        },
+        {
+          "id": "ito-039",
+          "slug": "039",
+          "num": "39화",
+          "title": "039화 - 사진에는 비가 오지 않았다",
+          "chars": 7535,
+          "embedded": true
+        },
+        {
+          "id": "ito-040",
+          "slug": "040",
+          "num": "40화",
+          "title": "040화 - 누구도 서명하지 않은 줄",
+          "chars": 6609,
+          "embedded": true
+        },
+        {
+          "id": "ito-041",
+          "slug": "041",
+          "num": "41화",
+          "title": "041화 - 기차가 오지 않는 곳의 삯",
+          "chars": 7520,
+          "embedded": true
+        },
+        {
+          "id": "ito-042",
+          "slug": "042",
+          "num": "42화",
+          "title": "042화 - 내 이름을 어디에 쓸까요",
+          "chars": 7482,
+          "embedded": true
+        },
+        {
+          "id": "ito-043",
+          "slug": "043",
+          "num": "43화",
+          "title": "043화 - 서로의 돈통을 잠그다",
+          "chars": 7718,
+          "embedded": true
+        },
+        {
+          "id": "ito-044",
+          "slug": "044",
+          "num": "44화",
+          "title": "044화 - 세 말과 밥 세 그릇",
+          "chars": 7152,
+          "embedded": true
+        },
+        {
+          "id": "ito-045",
+          "slug": "045",
+          "num": "45화",
+          "title": "045화 - 쌀을 사겠다는 사람들",
+          "chars": 7097,
+          "embedded": true
+        },
+        {
+          "id": "ito-046",
+          "slug": "046",
+          "num": "46화",
+          "title": "046화 - 문이 닫힌 뒤에도 남는 돈",
+          "chars": 6910,
+          "embedded": true
+        },
+        {
+          "id": "ito-047",
+          "slug": "047",
+          "num": "47화",
+          "title": "047화 - 국채로는 삯을 못 냅니다",
+          "chars": 7692,
+          "embedded": true
+        },
+        {
+          "id": "ito-048",
+          "slug": "048",
+          "num": "48화",
+          "title": "048화 - 빈 이름의 증인",
+          "chars": 6733,
+          "embedded": true
+        },
+        {
+          "id": "ito-049",
+          "slug": "049",
+          "num": "49화",
+          "title": "049화 - 서명할 자리가 없는 나라",
+          "chars": 6665,
+          "embedded": true
+        },
+        {
+          "id": "ito-050",
+          "slug": "050",
+          "num": "50화",
+          "title": "050화 - 내 이름으로 받은 돈",
+          "chars": 7433,
+          "embedded": true
+        },
+        {
+          "id": "ito-051",
+          "slug": "051",
+          "num": "51화",
+          "title": "051화 - 열흘 빌려서 열 해 쓰는 물건",
+          "chars": 6883,
+          "embedded": true
+        },
+        {
+          "id": "ito-052",
+          "slug": "052",
+          "num": "52화",
+          "title": "052화 - 같은 화요일을 빌리는 사람들",
+          "chars": 6867,
+          "embedded": true
+        },
+        {
+          "id": "ito-053",
+          "slug": "053",
+          "num": "53화",
+          "title": "053화 - 두 번 주인이 되는 돈",
+          "chars": 6892,
+          "embedded": true
+        },
+        {
+          "id": "ito-054",
+          "slug": "054",
+          "num": "54화",
+          "title": "054화 - 서른 날 동안 빌린 문",
+          "chars": 6540,
+          "embedded": true
+        },
+        {
+          "id": "ito-055",
+          "slug": "055",
+          "num": "55화",
+          "title": "055화 - 여기서는 그냥 누나라고 불러",
+          "chars": 7567,
+          "embedded": true
+        },
+        {
+          "id": "ito-056",
+          "slug": "056",
+          "num": "56화",
+          "title": "056화 - 앞장을 빌려준 사람",
+          "chars": 6702,
+          "embedded": true
+        },
+        {
+          "id": "ito-057",
+          "slug": "057",
+          "num": "57화",
+          "title": "057화 - 그릇이 나가고 돈이 남는 곳",
+          "chars": 6756,
+          "embedded": true
+        },
+        {
+          "id": "ito-058",
+          "slug": "058",
+          "num": "58화",
+          "title": "058화 - 반납하는 데에도 돈이 든다",
+          "chars": 6572,
+          "embedded": true
+        },
+        {
+          "id": "ito-059",
+          "slug": "059",
+          "num": "59화",
+          "title": "059화 - 돈을 보내지 않는 은행 일",
+          "chars": 6921,
+          "embedded": true
+        },
+        {
+          "id": "ito-060",
+          "slug": "060",
+          "num": "60화",
+          "title": "060화 - 천 엔에 딸린 의자",
+          "chars": 6190,
+          "embedded": true
+        },
+        {
+          "id": "ito-061",
+          "slug": "061",
+          "num": "61화",
+          "title": "061화 - 우리 금고를 지나가지 않은 칠 엔",
+          "chars": 6341,
+          "embedded": true
+        },
+        {
+          "id": "ito-062",
+          "slug": "062",
+          "num": "62화",
+          "title": "062화 - 사장님 도장도 보류입니다",
+          "chars": 6998,
+          "embedded": true
+        },
+        {
+          "id": "ito-063",
+          "slug": "063",
+          "num": "63화",
+          "title": "063화 - 천을 사러 온 사람은 하나였다",
+          "chars": 7845,
+          "embedded": true
+        },
+        {
+          "id": "ito-064",
+          "slug": "064",
+          "num": "64화",
+          "title": "064화 - 사장이 공짜라서 망합니다",
+          "chars": 6925,
+          "embedded": true
+        },
+        {
+          "id": "ito-065",
+          "slug": "065",
+          "num": "65화",
+          "title": "065화 - 이 방의 주인은 하루에 두 번 바뀐다",
+          "chars": 7176,
+          "embedded": true
+        },
+        {
+          "id": "ito-066",
+          "slug": "066",
+          "num": "66화",
+          "title": "066화 - 정오에 돌아오는 수레",
+          "chars": 7213,
+          "embedded": true
+        },
+        {
+          "id": "ito-067",
+          "slug": "067",
+          "num": "67화",
+          "title": "067화 - 만기는 가게를 닫지 않는다",
+          "chars": 7136,
+          "embedded": true
+        },
+        {
+          "id": "ito-068",
+          "slug": "068",
+          "num": "68화",
+          "title": "068화 - 돈을 잃은 사람이 먼저 묻는 것",
+          "chars": 7093,
+          "embedded": true
+        },
+        {
+          "id": "ito-069",
+          "slug": "069",
+          "num": "69화",
+          "title": "069화 - 오후 세 시에 사라지는 사람",
+          "chars": 7164,
+          "embedded": true
+        },
+        {
+          "id": "ito-070",
+          "slug": "070",
+          "num": "70화",
+          "title": "070화 - 반대하는 사람의 삯",
+          "chars": 6594,
+          "embedded": true
+        },
+        {
+          "id": "ito-071",
+          "slug": "071",
+          "num": "71화",
+          "title": "071화 - 사흘 일찍 온 물건",
+          "chars": 7249,
+          "embedded": true
+        },
+        {
+          "id": "ito-072",
+          "slug": "072",
+          "num": "72화",
+          "title": "072화 - 반으로 접히는 판",
+          "chars": 7051,
+          "embedded": true
+        },
+        {
+          "id": "ito-073",
+          "slug": "073",
+          "num": "73화",
+          "title": "073화 - 종이 한 장을 받지 않겠습니다",
+          "chars": 7041,
+          "embedded": true
+        },
+        {
+          "id": "ito-074",
+          "slug": "074",
+          "num": "74화",
+          "title": "074화 - 배가 없는 날의 운임",
+          "chars": 6374,
+          "embedded": true
+        },
+        {
+          "id": "ito-075",
+          "slug": "075",
+          "num": "75화",
+          "title": "075화 - 열쇠가 두 개 있는 날",
+          "chars": 6867,
+          "embedded": true
+        },
+        {
+          "id": "ito-076",
+          "slug": "076",
+          "num": "76화",
+          "title": "076화 - 도장 찍지 않은 사람의 땅",
+          "chars": 6663,
+          "embedded": true
+        },
+        {
+          "id": "ito-077",
+          "slug": "077",
+          "num": "77화",
+          "title": "077화 - 문을 여는 값",
+          "chars": 6570,
+          "embedded": true
+        },
+        {
+          "id": "ito-078",
+          "slug": "078",
+          "num": "78화",
+          "title": "078화 - 닫힌 길에도 삯은 든다",
+          "chars": 5816,
+          "embedded": true
+        },
+        {
+          "id": "ito-079",
+          "slug": "079",
+          "num": "79화",
+          "title": "079화 - 이곳은 빈집이 아닙니다",
+          "chars": 7134,
+          "embedded": true
+        },
+        {
+          "id": "ito-080",
+          "slug": "080",
+          "num": "80화",
+          "title": "080화 - 두 값을 받는 문",
+          "chars": 6145,
+          "embedded": true
+        },
+        {
+          "id": "ito-081",
+          "slug": "081",
+          "num": "81화",
+          "title": "081화 - 싼 독점의 값",
+          "chars": 6636,
+          "embedded": true
+        },
+        {
+          "id": "ito-082",
+          "slug": "082",
+          "num": "82화",
+          "title": "082화 - 먼저 쓰지 않는 사람",
+          "chars": 6603,
+          "embedded": true
+        },
+        {
+          "id": "ito-083",
+          "slug": "083",
+          "num": "83화",
+          "title": "083화 - 먼저 달아보는 두 집",
+          "chars": 6040,
+          "embedded": true
+        },
+        {
+          "id": "ito-084",
+          "slug": "084",
+          "num": "84화",
+          "title": "084화 - 들보 위에 있는 돈",
+          "chars": 7205,
+          "embedded": true
+        },
+        {
+          "id": "ito-085",
+          "slug": "085",
+          "num": "85화",
+          "title": "085화 - 문값은 문 앞에서",
+          "chars": 7556,
+          "embedded": true
+        },
+        {
+          "id": "ito-086",
+          "slug": "086",
+          "num": "86화",
+          "title": "086화 - 명패보다 먼저 사는 것",
+          "chars": 7310,
+          "embedded": true
+        },
+        {
+          "id": "ito-087",
+          "slug": "087",
+          "num": "87화",
+          "title": "087화 - 서명하지 않은 쪽의 자리",
+          "chars": 6961,
+          "embedded": true
+        },
+        {
+          "id": "ito-088",
+          "slug": "088",
+          "num": "88화",
+          "title": "088화 - 오늘 실을 짐만",
+          "chars": 6439,
+          "embedded": true
+        },
+        {
+          "id": "ito-089",
+          "slug": "089",
+          "num": "89화",
+          "title": "089화 - 오늘 닫는다고 쓴 사람",
+          "chars": 7162,
+          "embedded": true
+        },
+        {
+          "id": "ito-090",
+          "slug": "090",
+          "num": "90화",
+          "title": "090화 - 아이한테 정산할 시간",
+          "chars": 6913,
+          "embedded": true
+        },
+        {
+          "id": "ito-091",
+          "slug": "091",
+          "num": "91화",
+          "title": "091화 - 열쇠를 가진 사람 말고",
+          "chars": 6738,
+          "embedded": true
+        },
+        {
+          "id": "ito-092",
+          "slug": "092",
+          "num": "92화",
+          "title": "092화 - 한 줄 빠진 영수증",
+          "chars": 6651,
+          "embedded": true
+        },
+        {
+          "id": "ito-093",
+          "slug": "093",
+          "num": "93화",
+          "title": "093화 - 그 집 장부의 주인",
+          "chars": 7124,
+          "embedded": true
+        },
+        {
+          "id": "ito-094",
+          "slug": "094",
+          "num": "94화",
+          "title": "094화 - 나무 값은 지붕 밑에서",
+          "chars": 6411,
+          "embedded": true
+        },
+        {
+          "id": "ito-095",
+          "slug": "095",
+          "num": "95화",
+          "title": "095화 - 팔린 나무, 남은 문장",
+          "chars": 6243,
+          "embedded": true
+        },
+        {
+          "id": "ito-096",
+          "slug": "096",
+          "num": "96화",
+          "title": "096화 - 명단에서 빼 달라는 사람",
+          "chars": 6459,
+          "embedded": true
+        },
+        {
+          "id": "ito-097",
+          "slug": "097",
+          "num": "97화",
+          "title": "097화 - 아직 문을 닫지 않은 학교",
+          "chars": 6596,
+          "embedded": true
+        },
+        {
+          "id": "ito-098",
+          "slug": "098",
+          "num": "98화",
+          "title": "098화 - 처음 꺼내 쓴 스물네 엔",
+          "chars": 6412,
+          "embedded": true
+        },
+        {
+          "id": "ito-099",
+          "slug": "099",
+          "num": "99화",
+          "title": "099화 - 끝내 돌려주는 것",
+          "chars": 6318,
+          "embedded": true
+        },
+        {
+          "id": "ito-100",
+          "slug": "100",
+          "num": "100화",
+          "title": "100화 - 제국의 장부를 덮는 사람",
+          "chars": 6420,
+          "embedded": true
+        },
+        {
+          "id": "ito-101",
+          "slug": "101",
+          "num": "101화",
+          "title": "101화 - 이름 없는 자리를 사는 법",
+          "chars": 6361,
+          "embedded": true
+        },
+        {
+          "id": "ito-102",
+          "slug": "102",
+          "num": "102화",
+          "title": "102화 - 먼저 팔 사람이 먼저 말한다",
+          "chars": 6527,
+          "embedded": true
+        },
+        {
+          "id": "ito-103",
+          "slug": "103",
+          "num": "103화",
+          "title": "103화 - 의자에 앉기 전에",
+          "chars": 6936,
+          "embedded": true
+        },
         {
           "id": "ito-104",
           "slug": "104",
           "num": "104화",
           "title": "104화 - 오지 않은 허가증",
           "chars": 6226,
-          "embedded": false
+          "embedded": true
+        },
+        {
+          "id": "ito-105",
+          "slug": "105",
+          "num": "105화",
+          "title": "105화 - 돌아갈 배의 값",
+          "chars": 6153,
+          "embedded": true
+        },
+        {
+          "id": "ito-106",
+          "slug": "106",
+          "num": "106화",
+          "title": "106화 - 벽을 빌리는 사람",
+          "chars": 6653,
+          "embedded": true
+        },
+        {
+          "id": "ito-107",
+          "slug": "107",
+          "num": "107화",
+          "title": "107화 - 두 번 닫는 함",
+          "chars": 7228,
+          "embedded": true
+        },
+        {
+          "id": "ito-108",
+          "slug": "108",
+          "num": "108화",
+          "title": "108화 - 멀쩡하다는 편지",
+          "chars": 5789,
+          "embedded": true
+        },
+        {
+          "id": "ito-109",
+          "slug": "109",
+          "num": "109화",
+          "title": "109화 - 반송할 자리를 남겨라",
+          "chars": 6735,
+          "embedded": true
+        },
+        {
+          "id": "ito-110",
+          "slug": "110",
+          "num": "110화",
+          "title": "110화 - 문을 닫을 사람",
+          "chars": 5658,
+          "embedded": true
+        },
+        {
+          "id": "ito-111",
+          "slug": "111",
+          "num": "111화",
+          "title": "111화 - 첫 번째 반대",
+          "chars": 6618,
+          "embedded": true
+        },
+        {
+          "id": "ito-112",
+          "slug": "112",
+          "num": "112화",
+          "title": "112화 - 대신 결석할 권리",
+          "chars": 5824,
+          "embedded": true
+        },
+        {
+          "id": "ito-113",
+          "slug": "113",
+          "num": "113화",
+          "title": "113화 - 접는 값",
+          "chars": 5849,
+          "embedded": true
+        },
+        {
+          "id": "ito-114",
+          "slug": "114",
+          "num": "114화",
+          "title": "114화 - 사흘째의 영수증",
+          "chars": 5723,
+          "embedded": true
+        },
+        {
+          "id": "ito-115",
+          "slug": "115",
+          "num": "115화",
+          "title": "115화 - 돌아오는 손",
+          "chars": 6319,
+          "embedded": true
+        },
+        {
+          "id": "ito-116",
+          "slug": "116",
+          "num": "116화",
+          "title": "116화 - 문 두 개의 가격",
+          "chars": 5992,
+          "embedded": true
+        },
+        {
+          "id": "ito-117",
+          "slug": "117",
+          "num": "117화",
+          "title": "117화 - 제일 싼 칸",
+          "chars": 6089,
+          "embedded": true
+        },
+        {
+          "id": "ito-118",
+          "slug": "118",
+          "num": "118화",
+          "title": "118화 - 싼 쌀은 누구를 기다리나",
+          "chars": 6574,
+          "embedded": true
+        },
+        {
+          "id": "ito-119",
+          "slug": "119",
+          "num": "119화",
+          "title": "119화 - 오래된 달력",
+          "chars": 6667,
+          "embedded": true
+        },
+        {
+          "id": "ito-120",
+          "slug": "120",
+          "num": "120화",
+          "title": "120화 - 썩지 않는 쪽",
+          "chars": 6161,
+          "embedded": true
+        },
+        {
+          "id": "ito-121",
+          "slug": "121",
+          "num": "121화",
+          "title": "121화 - 열 배가 사라진 날",
+          "chars": 6410,
+          "embedded": true
+        },
+        {
+          "id": "ito-122",
+          "slug": "122",
+          "num": "122화",
+          "title": "122화 - 밀린 품은 남는다",
+          "chars": 5798,
+          "embedded": true
+        },
+        {
+          "id": "ito-123",
+          "slug": "123",
+          "num": "123화",
+          "title": "123화 - 지워도 들리는 이름",
+          "chars": 6390,
+          "embedded": true
+        },
+        {
+          "id": "ito-124",
+          "slug": "124",
+          "num": "124화",
+          "title": "124화 - 등본이 건너는 동안",
+          "chars": 5825,
+          "embedded": true
+        },
+        {
+          "id": "ito-125",
+          "slug": "125",
+          "num": "125화",
+          "title": "125화 - 남은 자리",
+          "chars": 6247,
+          "embedded": true
+        },
+        {
+          "id": "ito-126",
+          "slug": "126",
+          "num": "126화",
+          "title": "126화 - 은행 앞의 의자",
+          "chars": 5815,
+          "embedded": true
+        },
+        {
+          "id": "ito-127",
+          "slug": "127",
+          "num": "127화",
+          "title": "127화 - 반나절의 톱밥",
+          "chars": 5616,
+          "embedded": true
+        },
+        {
+          "id": "ito-128",
+          "slug": "128",
+          "num": "128화",
+          "title": "128화 - 저울에 올라가지 않는 집",
+          "chars": 5807,
+          "embedded": true
+        },
+        {
+          "id": "ito-129",
+          "slug": "129",
+          "num": "129화",
+          "title": "129화 - 이름을 받지 않는 사람",
+          "chars": 5809,
+          "embedded": true
+        },
+        {
+          "id": "ito-130",
+          "slug": "130",
+          "num": "130화",
+          "title": "130화 - 명주실과 월급",
+          "chars": 5741,
+          "embedded": true
+        },
+        {
+          "id": "ito-131",
+          "slug": "131",
+          "num": "131화",
+          "title": "131화 - 이틀 뒤의 돈",
+          "chars": 6299,
+          "embedded": true
+        },
+        {
+          "id": "ito-132",
+          "slug": "132",
+          "num": "132화",
+          "title": "132화 - 다섯 엔의 끝",
+          "chars": 5896,
+          "embedded": true
+        },
+        {
+          "id": "ito-133",
+          "slug": "133",
+          "num": "133화",
+          "title": "133화 - 손을 들어도 표는 없다",
+          "chars": 6081,
+          "embedded": true
+        },
+        {
+          "id": "ito-134",
+          "slug": "134",
+          "num": "134화",
+          "title": "134화 - 주문서가 배보다 먼저 돌아왔다",
+          "chars": 6566,
+          "embedded": true
+        },
+        {
+          "id": "ito-135",
+          "slug": "135",
+          "num": "135화",
+          "title": "135화 - 금으로 바꿀 수 없는 것",
+          "chars": 6740,
+          "embedded": true
+        },
+        {
+          "id": "ito-136",
+          "slug": "136",
+          "num": "136화",
+          "title": "136화 - 문이 두 개 달린 창고",
+          "chars": 6467,
+          "embedded": true
+        },
+        {
+          "id": "ito-137",
+          "slug": "137",
+          "num": "137화",
+          "title": "137화 - 손을 든 셋, 돈을 낸 둘",
+          "chars": 6171,
+          "embedded": true
+        },
+        {
+          "id": "ito-138",
+          "slug": "138",
+          "num": "138화",
+          "title": "138화 - 내일의 값으로 오늘 사는 사람",
+          "chars": 6091,
+          "embedded": true
+        },
+        {
+          "id": "ito-139",
+          "slug": "139",
+          "num": "139화",
+          "title": "139화 - 내 이름으로 잃은 자리",
+          "chars": 6434,
+          "embedded": true
+        },
+        {
+          "id": "ito-140",
+          "slug": "140",
+          "num": "140화",
+          "title": "140화 - 찬성표를 버린 의장",
+          "chars": 5776,
+          "embedded": true
+        },
+        {
+          "id": "ito-141",
+          "slug": "141",
+          "num": "141화",
+          "title": "141화 - 사장이 모르는 첫 주문",
+          "chars": 6608,
+          "embedded": true
+        },
+        {
+          "id": "ito-142",
+          "slug": "142",
+          "num": "142화",
+          "title": "142화 - 공짜로 빌려준 건물",
+          "chars": 5751,
+          "embedded": true
+        },
+        {
+          "id": "ito-143",
+          "slug": "143",
+          "num": "143화",
+          "title": "143화 - 서로의 도장을 읽는 날",
+          "chars": 6485,
+          "embedded": true
+        },
+        {
+          "id": "ito-144",
+          "slug": "144",
+          "num": "144화",
+          "title": "144화 - 아무도 걷지 않는 수수료",
+          "chars": 6418,
+          "embedded": true
+        },
+        {
+          "id": "ito-145",
+          "slug": "145",
+          "num": "145화",
+          "title": "145화 - 성을 쓰지 않은 번역",
+          "chars": 6488,
+          "embedded": true
+        },
+        {
+          "id": "ito-146",
+          "slug": "146",
+          "num": "146화",
+          "title": "146화 - 팔 수 없는 저울",
+          "chars": 5920,
+          "embedded": true
+        },
+        {
+          "id": "ito-147",
+          "slug": "147",
+          "num": "147화",
+          "title": "147화 - 어머니가 가진 마지막 열쇠",
+          "chars": 6094,
+          "embedded": true
+        },
+        {
+          "id": "ito-148",
+          "slug": "148",
+          "num": "148화",
+          "title": "148화 - 명부에서 빠진 사람이 돈을 낸다",
+          "chars": 6194,
+          "embedded": true
+        },
+        {
+          "id": "ito-149",
+          "slug": "149",
+          "num": "149화",
+          "title": "149화 - 침묵할 때 치르는 값",
+          "chars": 6449,
+          "embedded": true
+        },
+        {
+          "id": "ito-150",
+          "slug": "150",
+          "num": "150화",
+          "title": "150화 - 내가 없는 날을 결재했다",
+          "chars": 5752,
+          "embedded": true
+        },
+        {
+          "id": "ito-151",
+          "slug": "151",
+          "num": "151화",
+          "title": "151화 - 두 번 삶은 천",
+          "chars": 6439,
+          "embedded": true
+        },
+        {
+          "id": "ito-152",
+          "slug": "152",
+          "num": "152화",
+          "title": "152화 - 빈 자루의 주인",
+          "chars": 5763,
+          "embedded": true
+        },
+        {
+          "id": "ito-153",
+          "slug": "153",
+          "num": "153화",
+          "title": "153화 - 오늘 문을 닫는 데 든 돈",
+          "chars": 6038,
+          "embedded": true
+        },
+        {
+          "id": "ito-154",
+          "slug": "154",
+          "num": "154화",
+          "title": "154화 - 장부에 없는 밥그릇",
+          "chars": 6025,
+          "embedded": true
+        },
+        {
+          "id": "ito-155",
+          "slug": "155",
+          "num": "155화",
+          "title": "155화 - 돌아갈 표를 사지 못한 사람",
+          "chars": 5975,
+          "embedded": true
+        },
+        {
+          "id": "ito-156",
+          "slug": "156",
+          "num": "156화",
+          "title": "156화 - 화로를 두 번 사는 법",
+          "chars": 6514,
+          "embedded": true
+        },
+        {
+          "id": "ito-157",
+          "slug": "157",
+          "num": "157화",
+          "title": "157화 - 일어날 때 잡는 쪽",
+          "chars": 7495,
+          "embedded": true
+        },
+        {
+          "id": "ito-158",
+          "slug": "158",
+          "num": "158화",
+          "title": "158화 - 신발 안쪽의 일곱 땀",
+          "chars": 7302,
+          "embedded": true
+        },
+        {
+          "id": "ito-159",
+          "slug": "159",
+          "num": "159화",
+          "title": "159화 - 마른 창고가 돈을 먹는 날",
+          "chars": 7408,
+          "embedded": true
+        },
+        {
+          "id": "ito-160",
+          "slug": "160",
+          "num": "160화",
+          "title": "160화 - 떠난 사람의 두 번째 서명",
+          "chars": 6731,
+          "embedded": true
+        },
+        {
+          "id": "ito-161",
+          "slug": "161",
+          "num": "161화",
+          "title": "161화 - 쓸 수 있는 쇠만 팔겠습니다",
+          "chars": 6742,
+          "embedded": true
+        },
+        {
+          "id": "ito-162",
+          "slug": "162",
+          "num": "162화",
+          "title": "162화 - 그 집 제일 어린 사람",
+          "chars": 6491,
+          "embedded": true
+        },
+        {
+          "id": "ito-163",
+          "slug": "163",
+          "num": "163화",
+          "title": "163화 - 작은 거울의 이삿값",
+          "chars": 6712,
+          "embedded": true
+        },
+        {
+          "id": "ito-164",
+          "slug": "164",
+          "num": "164화",
+          "title": "164화 - 일하지 않았다고 쓴 사람",
+          "chars": 6451,
+          "embedded": true
+        },
+        {
+          "id": "ito-165",
+          "slug": "165",
+          "num": "165화",
+          "title": "165화 - 점심이 오지 않는 가게",
+          "chars": 6861,
+          "embedded": true
+        },
+        {
+          "id": "ito-166",
+          "slug": "166",
+          "num": "166화",
+          "title": "166화 - 돌아오라는 말의 무게",
+          "chars": 6210,
+          "embedded": true
+        },
+        {
+          "id": "ito-167",
+          "slug": "167",
+          "num": "167화",
+          "title": "167화 - 열쇠만 남은 집",
+          "chars": 6641,
+          "embedded": true
+        },
+        {
+          "id": "ito-168",
+          "slug": "168",
+          "num": "168화",
+          "title": "168화 - 솥을 빌리는 사람들",
+          "chars": 6355,
+          "embedded": true
+        },
+        {
+          "id": "ito-169",
+          "slug": "169",
+          "num": "169화",
+          "title": "169화 - 만세 다음의 창구",
+          "chars": 7046,
+          "embedded": true
+        },
+        {
+          "id": "ito-170",
+          "slug": "170",
+          "num": "170화",
+          "title": "170화 - 먼저 돌아온 손",
+          "chars": 5860,
+          "embedded": true
+        },
+        {
+          "id": "ito-171",
+          "slug": "171",
+          "num": "171화",
+          "title": "171화 - 넘기는 사람이 없는 금고",
+          "chars": 6726,
+          "embedded": true
+        },
+        {
+          "id": "ito-172",
+          "slug": "172",
+          "num": "172화",
+          "title": "172화 - 할머니가 처음 찍은 값",
+          "chars": 7031,
+          "embedded": true
+        },
+        {
+          "id": "ito-173",
+          "slug": "173",
+          "num": "173화",
+          "title": "173화 - 삼십 일짜리 권한",
+          "chars": 6903,
+          "embedded": true
+        },
+        {
+          "id": "ito-174",
+          "slug": "174",
+          "num": "174화",
+          "title": "174화 - 어머니가 부른 값",
+          "chars": 6996,
+          "embedded": true
+        },
+        {
+          "id": "ito-175",
+          "slug": "175",
+          "num": "175화",
+          "title": "175화 - 나는 이 집의 첫 손님이다",
+          "chars": 6629,
+          "embedded": true
+        },
+        {
+          "id": "ito-176",
+          "slug": "176",
+          "num": "176화",
+          "title": "176화 - 이대로는 한 벌도 못 팝니다",
+          "chars": 6235,
+          "embedded": true
+        },
+        {
+          "id": "ito-177",
+          "slug": "177",
+          "num": "177화",
+          "title": "177화 - 빈 배를 사는 값",
+          "chars": 7197,
+          "embedded": true
+        },
+        {
+          "id": "ito-178",
+          "slug": "178",
+          "num": "178화",
+          "title": "178화 - 사장 없는 날의 값",
+          "chars": 7655,
+          "embedded": true
+        },
+        {
+          "id": "ito-179",
+          "slug": "179",
+          "num": "179화",
+          "title": "179화 - 지도를 거꾸로 매단 날",
+          "chars": 8338,
+          "embedded": true
+        },
+        {
+          "id": "ito-180",
+          "slug": "180",
+          "num": "180화",
+          "title": "180화 - 열쇠를 받지 않는 사람",
+          "chars": 6549,
+          "embedded": true
+        },
+        {
+          "id": "ito-181",
+          "slug": "181",
+          "num": "181화",
+          "title": "181화 - 나 대신 값을 부를 사람",
+          "chars": 7366,
+          "embedded": true
+        },
+        {
+          "id": "ito-182",
+          "slug": "182",
+          "num": "182화",
+          "title": "182화 - 방 하나로 두 번 살지 못한다",
+          "chars": 7225,
+          "embedded": true
+        },
+        {
+          "id": "ito-183",
+          "slug": "183",
+          "num": "183화",
+          "title": "183화 - 남은 그릇에는 밥을 담는다",
+          "chars": 6785,
+          "embedded": true
+        },
+        {
+          "id": "ito-184",
+          "slug": "184",
+          "num": "184화",
+          "title": "184화 - 돌아올 길에 남겨 둔 이름",
+          "chars": 6611,
+          "embedded": true
+        },
+        {
+          "id": "ito-185",
+          "slug": "185",
+          "num": "185화",
+          "title": "185화 - 정확히 맞지 않는 여섯 개",
+          "chars": 7161,
+          "embedded": true
+        },
+        {
+          "id": "ito-186",
+          "slug": "186",
+          "num": "186화",
+          "title": "186화 - 물이 올라오지 않는 날의 삯",
+          "chars": 6327,
+          "embedded": true
+        },
+        {
+          "id": "ito-187",
+          "slug": "187",
+          "num": "187화",
+          "title": "187화 - 대표가 없는 서명 칸",
+          "chars": 6541,
+          "embedded": true
+        },
+        {
+          "id": "ito-188",
+          "slug": "188",
+          "num": "188화",
+          "title": "188화 - 내 이름을 떼어낸 상자",
+          "chars": 6279,
+          "embedded": true
+        },
+        {
+          "id": "ito-189",
+          "slug": "189",
+          "num": "189화",
+          "title": "189화 - 받으러 가지 않는 돈",
+          "chars": 6957,
+          "embedded": true
+        },
+        {
+          "id": "ito-190",
+          "slug": "190",
+          "num": "190화",
+          "title": "190화 - 열 해 빌리고 하루씩 버는 돈",
+          "chars": 6444,
+          "embedded": true
+        },
+        {
+          "id": "ito-191",
+          "slug": "191",
+          "num": "191화",
+          "title": "191화 - 그 애가 알아서 올 저녁",
+          "chars": 6416,
+          "embedded": true
+        },
+        {
+          "id": "ito-192",
+          "slug": "192",
+          "num": "192화",
+          "title": "192화 - 두 사람 가운데 한 사람이 없다",
+          "chars": 6099,
+          "embedded": true
+        },
+        {
+          "id": "ito-193",
+          "slug": "193",
+          "num": "193화",
+          "title": "193화 - 내 주식은 내 방이 아니다",
+          "chars": 5889,
+          "embedded": true
+        },
+        {
+          "id": "ito-194",
+          "slug": "194",
+          "num": "194화",
+          "title": "194화 - 금고에서 나온 자는 어디로 갔나",
+          "chars": 5765,
+          "embedded": true
+        },
+        {
+          "id": "ito-195",
+          "slug": "195",
+          "num": "195화",
+          "title": "195화 - 도장이 찍혀도 남는 질문",
+          "chars": 6149,
+          "embedded": true
+        },
+        {
+          "id": "ito-196",
+          "slug": "196",
+          "num": "196화",
+          "title": "196화 - 고장 난 물건이 먼저 팔렸다",
+          "chars": 5816,
+          "embedded": true
+        },
+        {
+          "id": "ito-197",
+          "slug": "197",
+          "num": "197화",
+          "title": "197화 - 함 속에 지도를 넣지 않았다",
+          "chars": 5783,
+          "embedded": true
+        },
+        {
+          "id": "ito-198",
+          "slug": "198",
+          "num": "198화",
+          "title": "198화 - 먼저 틀렸다고 말할 수 있는 집",
+          "chars": 5964,
+          "embedded": true
         },
         {
           "id": "ito-199",
@@ -178,15 +4082,15 @@
           "num": "199화",
           "title": "199화 - 이름 칸 옆을 비워 둔 사람",
           "chars": 5942,
-          "embedded": false
+          "embedded": true
         },
         {
           "id": "ito-200",
           "slug": "200",
           "num": "200화",
-          "title": "200화 - 빈칸은 다음 사람의 자리다 [완결]",
+          "title": "200화 - 빈칸은 다음 사람의 자리다",
           "chars": 6552,
-          "embedded": false
+          "embedded": true
         }
       ]
     },
@@ -250,6 +4154,22 @@
           "num": "단편 1",
           "title": "실버벨의 크리스마스 — 오리온 팔 단편",
           "chars": 10170,
+          "embedded": true
+        }
+      ]
+    },
+    {
+      "id": "literary-shorts",
+      "title": "단편 문학선",
+      "status": "1편 완결 (현대 단편소설)",
+      "note": "삼거리 대장간과 아버지의 쇠를 그린 현대 단편소설 등",
+      "episodes": [
+        {
+          "id": "ls-001",
+          "slug": "001",
+          "num": "단편 1",
+          "title": "소금꽃 피는 쇠",
+          "chars": 15539,
           "embedded": true
         }
       ]
