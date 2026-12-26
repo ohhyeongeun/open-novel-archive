@@ -25,6 +25,9 @@ def main():
     parser.add_argument("--out", default="data", help="Output data directory (default: data)")
     args = parser.parse_args()
 
+    if not re.fullmatch(r"[a-zA-Z0-9_-]+", args.series):
+        parser.error(f"Invalid --series slug {args.series!r}: only [a-zA-Z0-9_-] allowed.")
+
     in_dir = Path(args.input)
     out_dir = Path(args.out)
     ep_dir = out_dir / "episodes" / args.series

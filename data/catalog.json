@@ -12,14 +12,70 @@
       "status": "연재중 · 프롤로그~7화 전편 수록",
       "note": "통합·리부트 에디션",
       "episodes": [
-        { "id": "hb-p", "slug": "p", "num": "P", "title": "프롤로그. 열람 등급: 대중 오락", "chars": 665, "embedded": true },
-        { "id": "hb-1", "slug": "001", "num": "1화", "title": "1화. 결재 대기", "chars": 7274, "embedded": true },
-        { "id": "hb-2", "slug": "002", "num": "2화", "title": "2화. 주사 강해율", "chars": 5588, "embedded": true },
-        { "id": "hb-3", "slug": "003", "num": "3화", "title": "3화. 사개치부", "chars": 4632, "embedded": true },
-        { "id": "hb-4", "slug": "004", "num": "4화", "title": "4화. 결재", "chars": 3647, "embedded": true },
-        { "id": "hb-5", "slug": "005", "num": "5화", "title": "5화. 환국면", "chars": 5757, "embedded": true },
-        { "id": "hb-6", "slug": "006", "num": "6화", "title": "6화. 1997년을 아는 남자", "chars": 5488, "embedded": true },
-        { "id": "hb-7", "slug": "007", "num": "7화", "title": "7화. 원(圓) 방어", "chars": 5153, "embedded": true }
+        {
+          "id": "hb-p",
+          "slug": "p",
+          "num": "P",
+          "title": "프롤로그. 열람 등급: 대중 오락",
+          "chars": 665,
+          "embedded": true
+        },
+        {
+          "id": "hb-1",
+          "slug": "001",
+          "num": "1화",
+          "title": "1화. 결재 대기",
+          "chars": 7274,
+          "embedded": false
+        },
+        {
+          "id": "hb-2",
+          "slug": "002",
+          "num": "2화",
+          "title": "2화. 주사 강해율",
+          "chars": 5588,
+          "embedded": false
+        },
+        {
+          "id": "hb-3",
+          "slug": "003",
+          "num": "3화",
+          "title": "3화. 사개치부",
+          "chars": 4632,
+          "embedded": false
+        },
+        {
+          "id": "hb-4",
+          "slug": "004",
+          "num": "4화",
+          "title": "4화. 결재",
+          "chars": 3647,
+          "embedded": false
+        },
+        {
+          "id": "hb-5",
+          "slug": "005",
+          "num": "5화",
+          "title": "5화. 환국면",
+          "chars": 5757,
+          "embedded": false
+        },
+        {
+          "id": "hb-6",
+          "slug": "006",
+          "num": "6화",
+          "title": "6화. 1997년을 아는 남자",
+          "chars": 5488,
+          "embedded": false
+        },
+        {
+          "id": "hb-7",
+          "slug": "007",
+          "num": "7화",
+          "title": "7화. 원(圓) 방어",
+          "chars": 5153,
+          "embedded": false
+        }
       ]
     },
     {
@@ -28,15 +84,78 @@
       "status": "본편 250화 완결 / 외전 280화·300화 구성 확인",
       "note": "대표·완결 5편 + 신규 4편(135·265·294·296화) 수록 (나머지 회차 scripts/build_catalog.py로 추가)",
       "episodes": [
-        { "id": "jw-135", "slug": "135", "num": "135화", "title": "제135화. 동토가 녹는 밤", "chars": 3912, "embedded": true },
-        { "id": "jw-226", "slug": "226", "num": "226화", "title": "제226화. 별점 4.8점의 잔상", "chars": 3574, "embedded": true },
-        { "id": "jw-240", "slug": "240", "num": "240화", "title": "제240화. 제412호 기안 용지", "chars": 3670, "embedded": true },
-        { "id": "jw-250", "slug": "250", "num": "250화", "title": "제250화. 열람 권한 없음 (본편 완결)", "chars": 3672, "embedded": true },
-        { "id": "jw-265", "slug": "265", "num": "265화", "title": "제265화. 외전 1부 · 분담금의 경로", "chars": 3302, "embedded": true },
-        { "id": "jw-279", "slug": "279", "num": "279화", "title": "제279화. 외전 2부 · 심계원 제2법정", "chars": 2877, "embedded": true },
-        { "id": "jw-280", "slug": "280", "num": "280화", "title": "제280화. 외전 2부 · 차비 계정", "chars": 3175, "embedded": true },
-        { "id": "jw-294", "slug": "294", "num": "294화", "title": "제294화. 외전 2부 · 정리반의 밤", "chars": 2882, "embedded": true },
-        { "id": "jw-296", "slug": "296", "num": "296화", "title": "제296화. 외전 2부 · 서른두 번째", "chars": 3275, "embedded": true }
+        {
+          "id": "jw-135",
+          "slug": "135",
+          "num": "135화",
+          "title": "제135화. 동토가 녹는 밤",
+          "chars": 3912,
+          "embedded": true
+        },
+        {
+          "id": "jw-226",
+          "slug": "226",
+          "num": "226화",
+          "title": "제226화. 별점 4.8점의 잔상",
+          "chars": 3574,
+          "embedded": false
+        },
+        {
+          "id": "jw-240",
+          "slug": "240",
+          "num": "240화",
+          "title": "제240화. 제412호 기안 용지",
+          "chars": 3670,
+          "embedded": false
+        },
+        {
+          "id": "jw-250",
+          "slug": "250",
+          "num": "250화",
+          "title": "제250화. 열람 권한 없음 (본편 완결)",
+          "chars": 3672,
+          "embedded": false
+        },
+        {
+          "id": "jw-265",
+          "slug": "265",
+          "num": "265화",
+          "title": "제265화. 외전 1부 · 분담금의 경로",
+          "chars": 3302,
+          "embedded": true
+        },
+        {
+          "id": "jw-279",
+          "slug": "279",
+          "num": "279화",
+          "title": "제279화. 외전 2부 · 심계원 제2법정",
+          "chars": 2877,
+          "embedded": false
+        },
+        {
+          "id": "jw-280",
+          "slug": "280",
+          "num": "280화",
+          "title": "제280화. 외전 2부 · 차비 계정",
+          "chars": 3175,
+          "embedded": false
+        },
+        {
+          "id": "jw-294",
+          "slug": "294",
+          "num": "294화",
+          "title": "제294화. 외전 2부 · 정리반의 밤",
+          "chars": 2882,
+          "embedded": true
+        },
+        {
+          "id": "jw-296",
+          "slug": "296",
+          "num": "296화",
+          "title": "제296화. 외전 2부 · 서른두 번째",
+          "chars": 3275,
+          "embedded": true
+        }
       ]
     },
     {
@@ -45,9 +164,30 @@
       "status": "200화 완결",
       "note": "대표·완결 3편 선공개 (1~101화 로컬 원고 및 나머지 회차 추가 가능)",
       "episodes": [
-        { "id": "ito-104", "slug": "104", "num": "104화", "title": "104화 - 오지 않은 허가증", "chars": 6226, "embedded": true },
-        { "id": "ito-199", "slug": "199", "num": "199화", "title": "199화 - 이름 칸 옆을 비워 둔 사람", "chars": 5942, "embedded": true },
-        { "id": "ito-200", "slug": "200", "num": "200화", "title": "200화 - 빈칸은 다음 사람의 자리다 [완결]", "chars": 6552, "embedded": true }
+        {
+          "id": "ito-104",
+          "slug": "104",
+          "num": "104화",
+          "title": "104화 - 오지 않은 허가증",
+          "chars": 6226,
+          "embedded": false
+        },
+        {
+          "id": "ito-199",
+          "slug": "199",
+          "num": "199화",
+          "title": "199화 - 이름 칸 옆을 비워 둔 사람",
+          "chars": 5942,
+          "embedded": false
+        },
+        {
+          "id": "ito-200",
+          "slug": "200",
+          "num": "200화",
+          "title": "200화 - 빈칸은 다음 사람의 자리다 [완결]",
+          "chars": 6552,
+          "embedded": false
+        }
       ]
     },
     {
@@ -56,7 +196,14 @@
       "status": "1화 파일럿 수록 (하드판타지·과학 마법)",
       "note": "계정 대화 아카이브 복원 · 물리학도 주인공의 마도 산업혁명기",
       "episodes": [
-        { "id": "mp-1", "slug": "001", "num": "1화", "title": "제1화. 마법에는 이유가 있어야 한다", "chars": 5484, "embedded": true }
+        {
+          "id": "mp-1",
+          "slug": "001",
+          "num": "1화",
+          "title": "제1화. 마법에는 이유가 있어야 한다",
+          "chars": 5484,
+          "embedded": false
+        }
       ]
     },
     {
@@ -65,9 +212,30 @@
       "status": "3편 수록 (헌터·힐링·아포칼립스)",
       "note": "계정 대화 아카이브에서 추출한 별도 단편·1화 기획 모음",
       "episodes": [
-        { "id": "ms-1", "slug": "001", "num": "단편 1", "title": "SSS급 헌터들의 고장 난 무기를 고쳐줍니다 — 1화", "chars": 3146, "embedded": true },
-        { "id": "ms-2", "slug": "002", "num": "단편 2", "title": "퇴사하고 시골에 목욕탕을 열었더니 거물들이 줄을 섬 — 1화", "chars": 2969, "embedded": true },
-        { "id": "ms-3", "slug": "003", "num": "단편 3", "title": "지구 멸망 D-180, 해고당해서 나만 살 벙커를 짓습니다 — 1화", "chars": 2990, "embedded": true }
+        {
+          "id": "ms-1",
+          "slug": "001",
+          "num": "단편 1",
+          "title": "SSS급 헌터들의 고장 난 무기를 고쳐줍니다 — 1화",
+          "chars": 3146,
+          "embedded": false
+        },
+        {
+          "id": "ms-2",
+          "slug": "002",
+          "num": "단편 2",
+          "title": "퇴사하고 시골에 목욕탕을 열었더니 거물들이 줄을 섬 — 1화",
+          "chars": 2969,
+          "embedded": false
+        },
+        {
+          "id": "ms-3",
+          "slug": "003",
+          "num": "단편 3",
+          "title": "지구 멸망 D-180, 해고당해서 나만 살 벙커를 짓습니다 — 1화",
+          "chars": 2990,
+          "embedded": false
+        }
       ]
     },
     {
@@ -76,7 +244,14 @@
       "status": "1편 완결 (하드 SF·크리스마스 단편)",
       "note": "실버벨, 별의 직조자, 다이슨 트리(에테르의 숲), 녹색의 침묵",
       "episodes": [
-        { "id": "oa-1", "slug": "001", "num": "단편 1", "title": "실버벨의 크리스마스 — 오리온 팔 단편", "chars": 10170, "embedded": true }
+        {
+          "id": "oa-1",
+          "slug": "001",
+          "num": "단편 1",
+          "title": "실버벨의 크리스마스 — 오리온 팔 단편",
+          "chars": 10170,
+          "embedded": true
+        }
       ]
     },
     {
@@ -85,7 +260,14 @@
       "status": "1편 수록 (2022 Drive 초안)",
       "note": "Google Drive에 보관된 초기 단문 습작",
       "episodes": [
-        { "id": "ed-1", "slug": "001", "num": "습작", "title": "글로벌 엘리트가 되었다 (2022 초안)", "chars": 406, "embedded": true }
+        {
+          "id": "ed-1",
+          "slug": "001",
+          "num": "습작",
+          "title": "글로벌 엘리트가 되었다 (2022 초안)",
+          "chars": 406,
+          "embedded": true
+        }
       ]
     }
   ]
