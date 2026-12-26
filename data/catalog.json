@@ -25,14 +25,18 @@
     {
       "id": "jwachon",
       "title": "좌천된 국정원 분석관이 대체역사로 출근함",
-      "status": "본편 250화 완결 / 외전 280화 확인",
-      "note": "대표·완결 5편 선공개 (나머지 회차 scripts/build_catalog.py로 추가)",
+      "status": "본편 250화 완결 / 외전 280화·300화 구성 확인",
+      "note": "대표·완결 5편 + 신규 4편(135·265·294·296화) 수록 (나머지 회차 scripts/build_catalog.py로 추가)",
       "episodes": [
+        { "id": "jw-135", "slug": "135", "num": "135화", "title": "제135화. 동토가 녹는 밤", "chars": 3912, "embedded": true },
         { "id": "jw-226", "slug": "226", "num": "226화", "title": "제226화. 별점 4.8점의 잔상", "chars": 3574, "embedded": true },
         { "id": "jw-240", "slug": "240", "num": "240화", "title": "제240화. 제412호 기안 용지", "chars": 3670, "embedded": true },
         { "id": "jw-250", "slug": "250", "num": "250화", "title": "제250화. 열람 권한 없음 (본편 완결)", "chars": 3672, "embedded": true },
+        { "id": "jw-265", "slug": "265", "num": "265화", "title": "제265화. 외전 1부 · 분담금의 경로", "chars": 3302, "embedded": true },
         { "id": "jw-279", "slug": "279", "num": "279화", "title": "제279화. 외전 2부 · 심계원 제2법정", "chars": 2877, "embedded": true },
-        { "id": "jw-280", "slug": "280", "num": "280화", "title": "제280화. 외전 2부 · 차비 계정", "chars": 3175, "embedded": true }
+        { "id": "jw-280", "slug": "280", "num": "280화", "title": "제280화. 외전 2부 · 차비 계정", "chars": 3175, "embedded": true },
+        { "id": "jw-294", "slug": "294", "num": "294화", "title": "제294화. 외전 2부 · 정리반의 밤", "chars": 2882, "embedded": true },
+        { "id": "jw-296", "slug": "296", "num": "296화", "title": "제296화. 외전 2부 · 서른두 번째", "chars": 3275, "embedded": true }
       ]
     },
     {
