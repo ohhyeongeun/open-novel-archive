@@ -137,27 +137,12 @@
     fontBtn.textContent = state.font === 'serif' ? '명조' : '고딕';
   }
 
-  function setReaderMessage(text, codeHints) {
+  function setReaderMessage(text) {
     const bodyEl = document.getElementById('r-body');
     const p = document.createElement('p');
     p.style.color = 'var(--muted)';
     p.style.textAlign = 'center';
-    if (codeHints && codeHints.length > 0) {
-      const frag = document.createDocumentFragment();
-      frag.appendChild(document.createTextNode('이 회차의 JSON 파일이 아직 저장소에 업로드되지 않았습니다. '));
-      codeHints.forEach((hint, idx) => {
-        const codeEl = document.createElement('code');
-        codeEl.textContent = hint;
-        frag.appendChild(codeEl);
-        if (idx === 0 && codeHints.length > 1) {
-          frag.appendChild(document.createTextNode(' 또는 '));
-        }
-      });
-      frag.appendChild(document.createTextNode('로 업로드해 주세요.'));
-      p.appendChild(frag);
-    } else {
-      p.textContent = text;
-    }
+    p.textContent = text;
     bodyEl.replaceChildren(p);
   }
 
@@ -453,7 +438,7 @@
       state.lastRead = { seriesId: sid, slug: slug };
       save();
     } catch (err) {
-      setReaderMessage('', ['open-novel-archive-full.zip', 'scripts/build_catalog.py']);
+      setReaderMessage('이 회차는 현재 준비 중입니다.');
     }
 
     const idx = eps.findIndex(x => x.slug === slug);
