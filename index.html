@@ -43,6 +43,16 @@
     .reader-body { font-family:var(--font-serif); font-size:17px; line-height:1.85; word-break:keep-all; }
     .reader-body.sans { font-family:var(--font-sans); }
     .reader-body p { margin:0 0 1.2em; }
+    .reader-body hr.scene-break { border:none; text-align:center; margin:2em 0; height:auto; }
+    .reader-body hr.scene-break::before { content:'*  *  *'; color:var(--muted); letter-spacing:0.35em; font-size:0.9em; }
+    .reader-body blockquote { margin:1.2em 0; padding:10px 16px; border-left:3px solid var(--accent); background:var(--soft); border-radius:0 8px 8px 0; color:var(--text); }
+    .reader-body blockquote p { margin:0.4em 0; }
+    .reader-body ul { margin:0 0 1.2em; padding-left:1.5em; }
+    .reader-body li { margin:0.35em 0; }
+    .reader-body h3, .reader-body h4 { font-family:var(--font-serif); margin:1.6em 0 0.7em; line-height:1.4; }
+    .reader-body code { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:0.88em; background:var(--soft); padding:1px 5px; border-radius:4px; }
+    .reader-body strong { font-weight:700; }
+    .reader-body em { font-style:italic; }
     .hidden { display:none; }
     table { width:100%; border-collapse:collapse; font-size:13px; }
     th, td { padding:9px 10px; border-bottom:1px solid var(--border); text-align:left; }

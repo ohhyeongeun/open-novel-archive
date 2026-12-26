@@ -310,6 +310,112 @@
     setHash(`#series=${encodeURIComponent(s.id)}`);
   }
 
+  function renderInlineMd(text) {
+    const frag = document.createDocumentFragment();
+    const re = /`([^`\n]+)`|\*\*\*([^\s*](?:[^*\n]*?[^\s*])?)\*\*\*|\*\*([^\s*](?:[^*\n]*?[^\s*])?)\*\*|\*([^\s*](?:[^*\n]*?[^\s*])?)\*|~~([^\s~](?:[^~\n]*?[^\s~])?)~~/g;
+    let last = 0;
+    let m;
+    while ((m = re.exec(text)) !== null) {
+      if (m.index > last) {
+        frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+      }
+      if (m[1] !== undefined) {
+        const el = document.createElement('code');
+        el.textContent = m[1];
+        frag.appendChild(el);
+      } else if (m[2] !== undefined) {
+        const s = document.createElement('strong');
+        const em = document.createElement('em');
+        em.textContent = m[2];
+        s.appendChild(em);
+        frag.appendChild(s);
+      } else if (m[3] !== undefined) {
+        const el = document.createElement('strong');
+        el.textContent = m[3];
+        frag.appendChild(el);
+      } else if (m[4] !== undefined) {
+        const el = document.createElement('em');
+        el.textContent = m[4];
+        frag.appendChild(el);
+      } else if (m[5] !== undefined) {
+        const el = document.createElement('del');
+        el.textContent = m[5];
+        frag.appendChild(el);
+      }
+      last = re.lastIndex;
+    }
+    if (last < text.length) {
+      frag.appendChild(document.createTextNode(text.slice(last)));
+    }
+    return frag;
+  }
+
+  function renderMarkdownBody(rawText) {
+    const frag = document.createDocumentFragment();
+    const lines = String(rawText ?? '').split(/\r?\n/);
+    let curList = null;
+    let curQuote = null;
+
+    function flushBlocks() {
+      if (curList) { frag.appendChild(curList); curList = null; }
+      if (curQuote) { frag.appendChild(curQuote); curQuote = null; }
+    }
+
+    for (const rawLine of lines) {
+      const s = rawLine.trim();
+      if (!s) {
+        flushBlocks();
+        continue;
+      }
+
+      if (/^([*\-_])(?:\s*\1){2,}$/.test(s)) {
+        flushBlocks();
+        const hr = document.createElement('hr');
+        hr.className = 'scene-break';
+        frag.appendChild(hr);
+        continue;
+      }
+
+      const hMatch = s.match(/^(#{1,4})\s+(.+)$/);
+      if (hMatch) {
+        flushBlocks();
+        const level = hMatch[1].length <= 2 ? 'h3' : 'h4';
+        const h = document.createElement(level);
+        h.appendChild(renderInlineMd(hMatch[2]));
+        frag.appendChild(h);
+        continue;
+      }
+
+      const qMatch = s.match(/^>\s?(.*)$/);
+      if (qMatch) {
+        if (curList) { frag.appendChild(curList); curList = null; }
+        if (!curQuote) curQuote = document.createElement('blockquote');
+        const p = document.createElement('p');
+        p.appendChild(renderInlineMd(qMatch[1]));
+        curQuote.appendChild(p);
+        continue;
+      }
+
+      const liMatch = s.match(/^[-*]\s+(.+)$/);
+      if (liMatch) {
+        if (curQuote) { frag.appendChild(curQuote); curQuote = null; }
+        if (!curList) curList = document.createElement('ul');
+        const li = document.createElement('li');
+        li.appendChild(renderInlineMd(liMatch[1]));
+        curList.appendChild(li);
+        continue;
+      }
+
+      flushBlocks();
+      const p = document.createElement('p');
+      p.appendChild(renderInlineMd(s));
+      frag.appendChild(p);
+    }
+
+    flushBlocks();
+    return frag;
+  }
+
   async function openEp(sid, slug) {
     const seriesList = Array.isArray(catalog.series) ? catalog.series : [];
     const s = seriesList.find(x => x.id === sid);
@@ -342,15 +448,7 @@
         epCache.set(key, await res.json());
       }
       const ep = epCache.get(key);
-      const frag = document.createDocumentFragment();
-      String(ep && ep.body !== undefined ? ep.body : '')
-        .split(/\r?\n/)
-        .filter(l => l.trim())
-        .forEach(line => {
-          const p = document.createElement('p');
-          p.textContent = line;
-          frag.appendChild(p);
-        });
+      const frag = renderMarkdownBody(ep && ep.body !== undefined ? ep.body : '');
       document.getElementById('r-body').replaceChildren(frag);
       state.lastRead = { seriesId: sid, slug: slug };
       save();
